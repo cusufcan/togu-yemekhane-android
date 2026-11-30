@@ -1,72 +1,46 @@
 {
-  "weekStart": "2026-11-23",
-  "weekEnd": "2026-11-27",
+  "weekStart": "2026-11-30",
+  "weekEnd": "2026-12-04",
   "days": [
     {
-      "date": "2026-11-23",
+      "date": "2026-11-30",
       "dishes": [
         {
-          "name": "Ezogelin çorba",
+          "name": "Mercimek çorba",
           "vegetarian": false
         },
         {
-          "name": "Hasanpaşa köfte",
+          "name": "Tas kebabı",
           "vegetarian": false
         },
         {
-          "name": "Bulgur pilavı",
+          "name": "Bezelyeli pirinç pilavı",
           "vegetarian": false
         },
         {
-          "name": "Çikolatalı puding",
+          "name": "Kadayıf",
           "vegetarian": false
         },
         {
-          "name": "Patates graten",
+          "name": "Taze fasulye",
           "vegetarian": true
         }
       ],
-      "calories": 1056
+      "calories": 1232
     },
     {
-      "date": "2026-11-24",
-      "dishes": [
-        {
-          "name": "Toyga çorba",
-          "vegetarian": false
-        },
-        {
-          "name": "Körili tavuk",
-          "vegetarian": false
-        },
-        {
-          "name": "Mısırlı pirinç pilavı",
-          "vegetarian": false
-        },
-        {
-          "name": "Meyve",
-          "vegetarian": false
-        },
-        {
-          "name": "Mantar sote",
-          "vegetarian": true
-        }
-      ],
-      "calories": 977
-    },
-    {
-      "date": "2026-11-25",
+      "date": "2026-12-01",
       "dishes": [
         {
           "name": "Domates çorba",
           "vegetarian": false
         },
         {
-          "name": "Kıymalı ıspanak",
+          "name": "Tavuk sote",
           "vegetarian": false
         },
         {
-          "name": "Makarna",
+          "name": "Sebzeli bulgur pilavı",
           "vegetarian": false
         },
         {
@@ -74,63 +48,89 @@
           "vegetarian": false
         },
         {
-          "name": "Pırasa yemeği",
+          "name": "Yumurtalı ıspanak",
           "vegetarian": true
         }
       ],
-      "calories": 969
+      "calories": 954
     },
     {
-      "date": "2026-11-26",
+      "date": "2026-12-02",
       "dishes": [
         {
-          "name": "Ispanak çorba",
+          "name": "Toyga çorba",
           "vegetarian": false
         },
         {
-          "name": "Macar gulaş",
+          "name": "Garnitürlü köfte",
           "vegetarian": false
         },
         {
-          "name": "Mercimekli bulgur pilavı",
+          "name": "Fasulye piyazı",
           "vegetarian": false
         },
         {
-          "name": "Un helvası",
+          "name": "Meyve",
           "vegetarian": false
         },
         {
-          "name": "Yoğurtlu makarna salatası",
+          "name": "Yoğurtlu brokoli",
           "vegetarian": true
         }
       ],
-      "calories": 1072
+      "calories": 980
     },
     {
-      "date": "2026-11-27",
+      "date": "2026-12-03",
       "dishes": [
         {
-          "name": "Aşçıbaşı çorba",
+          "name": "Ezogelin çorba",
           "vegetarian": false
         },
         {
-          "name": "Fırında patatesli soslu but",
+          "name": "Patates musakka",
           "vegetarian": false
         },
         {
-          "name": "Nohutlu pirinç pilavı",
+          "name": "Mantı",
           "vegetarian": false
         },
         {
-          "name": "Mevsim salata",
+          "name": "Tahin helva",
           "vegetarian": false
         },
         {
-          "name": "Bamya yemeği",
+          "name": "Mantar sote",
           "vegetarian": true
         }
       ],
-      "calories": 984
+      "calories": 1081
+    },
+    {
+      "date": "2026-12-04",
+      "dishes": [
+        {
+          "name": "Çeşmi nigar çorbası",
+          "vegetarian": false
+        },
+        {
+          "name": "Kavurma",
+          "vegetarian": false
+        },
+        {
+          "name": "Pirinç pilavı",
+          "vegetarian": false
+        },
+        {
+          "name": "Ayran",
+          "vegetarian": false
+        },
+        {
+          "name": "Gül böreği",
+          "vegetarian": true
+        }
+      ],
+      "calories": 1066
     }
   ]
 }
