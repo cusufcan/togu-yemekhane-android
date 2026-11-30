@@ -6,6 +6,9 @@ on:
     # UTC. Türkiye saatiyle hafta içi 07:17-18:17 her saat, hafta sonu 10:43 ve 18:43.
     - cron: "17 4-15 * * 1-5"
     - cron: "43 7,15 * * 0,6"
+    # Pazartesi 09:07-11:52 her çeyrekte: üniversite yeni haftayı genelde 9-10 arası yükler.
+    # Asıl tetik cron-job.org (dakikasında çalışır); bu, o çökerse diye yedektir.
+    - cron: "7,22,37,52 6-8 * * 1"
   workflow_dispatch:
 
 permissions:
