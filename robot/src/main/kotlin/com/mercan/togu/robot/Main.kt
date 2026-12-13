@@ -15,6 +15,10 @@ fun main(args: Array<String>) {
     val output = Path.of(args.singleOrNull() ?: error("Kullanım: robot <çıktı klasörü>"))
     try {
         val week = MenuPageParser.parse(download())
+        if (week == null) {
+            println("Menü henüz girilmemiş, mevcut veriler korundu.")
+            return
+        }
         val changed = MenuStore(output).save(week)
         println("${week.weekStart} haftası: ${if (changed) "güncellendi" else "değişiklik yok"}")
     } catch (e: MenuPageException) {

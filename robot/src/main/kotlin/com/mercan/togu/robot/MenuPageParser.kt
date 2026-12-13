@@ -26,17 +26,21 @@ object MenuPageParser {
     private val calorieText = Regex("""Toplam Kalori\s*:?\s*(\d+)?""")
     private val whitespace = Regex("""[\s ]+""")
 
-    fun parse(html: String): WeekMenu {
+    /** Yalnızca üniversite tüm günlerde menünün girilmediğini belirtiyorsa null döner. */
+    fun parse(html: String): WeekMenu? {
         val document = Jsoup.parse(html)
         val start = document.date("haftaBasi")
         val end = document.date("haftaSonu")
         if (start.dayOfWeek != DayOfWeek.MONDAY) fail("Hafta pazartesi başlamıyor: $start")
         if (end != start.plusDays(DAY_COUNT - 1L)) fail("Hafta aralığı beklenmedik: $start - $end")
 
+        val cells = document.dayCells()
+        if (cells.all { it.text() == "Menü girilmemiş" }) return null
+
         val week = WeekMenu(
             weekStart = start.toString(),
             weekEnd = end.toString(),
-            days = document.dayCells().mapIndexed { index, cell -> cell.toDay(start.plusDays(index.toLong())) },
+            days = cells.mapIndexed { index, cell -> cell.toDay(start.plusDays(index.toLong())) },
         )
         // Site tatillerde ya da güncellenirken tek satırlık yer tutucu gösterebiliyor.
         if (week.days.none { it.dishes.size >= MIN_DISHES_IN_REAL_DAY }) fail("$start haftasında menü yok")

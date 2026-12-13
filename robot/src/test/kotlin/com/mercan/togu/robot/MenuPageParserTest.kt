@@ -11,7 +11,7 @@ class MenuPageParserTest {
 
     @Test
     fun readsWeekAndDayDates() {
-        val week = MenuPageParser.parse(page)
+        val week = readMenu(page)
 
         assertEquals("2026-11-23", week.weekStart)
         assertEquals("2026-11-27", week.weekEnd)
@@ -23,7 +23,7 @@ class MenuPageParserTest {
 
     @Test
     fun readsDishesVegetarianMarkAndCalories() {
-        val monday = MenuPageParser.parse(page).days.first()
+        val monday = readMenu(page).days.first()
 
         assertEquals(
             listOf(
@@ -40,14 +40,14 @@ class MenuPageParserTest {
 
     @Test
     fun acceptsSpaceBeforeVegetarianMark() {
-        val tuesday = MenuPageParser.parse(page).days[1]
+        val tuesday = readMenu(page).days[1]
 
         assertEquals(Dish("Mantar sote", vegetarian = true), tuesday.dishes.last())
     }
 
     @Test
     fun everyDayHasFiveDishesAndCalories() {
-        val days = MenuPageParser.parse(page).days
+        val days = readMenu(page).days
 
         assertEquals(List(5) { 5 }, days.map { it.dishes.size })
         assertEquals(listOf(1056, 977, 989, 1072, 984), days.map { it.calories })
@@ -56,12 +56,12 @@ class MenuPageParserTest {
     /** Sunucu tarayıcı olmayan isteklere `<font>` etiketli sayfa veriyor; sonuç aynı olmalı. */
     @Test
     fun plainClientMarkupGivesSameResult() {
-        assertEquals(MenuPageParser.parse(page), MenuPageParser.parse(resource("week-plain.html")))
+        assertEquals(readMenu(page), MenuPageParser.parse(resource("week-plain.html")))
     }
 
     @Test
     fun emptyDayIsKeptWithoutDishes() {
-        val day = MenuPageParser.parse(samplePage(days = listOf("Çorba<hr>Pilav", "", "Tatil", "", ""))).days
+        val day = readMenu(samplePage(days = listOf("Çorba<hr>Pilav", "", "Tatil", "", ""))).days
 
         assertTrue(day[1].dishes.isEmpty())
         assertNull(day[1].calories)
@@ -70,10 +70,17 @@ class MenuPageParserTest {
 
     @Test
     fun missingCaloriesBecomeNull() {
-        val day = MenuPageParser.parse(samplePage(days = listOf("Çorba<hr>Pilav<hr>Toplam Kalori: <b></b>", "", "", "", ""))).days[0]
+        val day = readMenu(samplePage(days = listOf("Çorba<hr>Pilav<hr>Toplam Kalori: <b></b>", "", "", "", ""))).days[0]
 
         assertEquals(2, day.dishes.size)
         assertNull(day.calories)
+    }
+
+    @Test
+    fun skipsWeekOnlyWhenAllDaysExplicitlySayMenuIsMissing() {
+        val html = samplePage(days = List(5) { "<font>Menü&nbsp;girilmemiş</font>" })
+
+        assertNull(MenuPageParser.parse(html))
     }
 
     @Test
@@ -84,6 +91,9 @@ class MenuPageParserTest {
             "pazartesi değil" to samplePage(start = "24.11.2026", end = "28.11.2026"),
             "aralık yanlış" to samplePage(end = "28.11.2026"),
             "eksik gün" to samplePage(days = List(4) { "Çorba<hr>Pilav" }),
+            "boş hücreler" to samplePage(days = List(5) { "" }),
+            "eksik bildirim" to samplePage(days = List(4) { "Menü girilmemiş" } + ""),
+            "hatalı hafta" to samplePage(end = "28.11.2026", days = List(5) { "Menü girilmemiş" }),
             "yer tutucu" to samplePage(days = List(5) { "Menü hazırlanıyor" }),
         )
 
@@ -91,6 +101,8 @@ class MenuPageParserTest {
             assertThrows(name, MenuPageException::class.java) { MenuPageParser.parse(html) }
         }
     }
+
+    private fun readMenu(html: String) = checkNotNull(MenuPageParser.parse(html))
 
     private fun samplePage(
         start: String = "23.11.2026",
