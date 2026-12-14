@@ -1,24 +1,50 @@
 {
-  "weekStart": "2026-12-07",
-  "weekEnd": "2026-12-11",
+  "weekStart": "2026-12-14",
+  "weekEnd": "2026-12-18",
   "days": [
     {
-      "date": "2026-12-07",
+      "date": "2026-12-14",
       "dishes": [
         {
-          "name": "Yayla çorba",
+          "name": "Mantar çorba",
           "vegetarian": false
         },
         {
-          "name": "Misket köfte",
+          "name": "Fırın köfte",
           "vegetarian": false
         },
         {
-          "name": "Makarna",
+          "name": "Bulgur pilavı",
           "vegetarian": false
         },
         {
-          "name": "Meyve",
+          "name": "Kazandibi",
+          "vegetarian": false
+        },
+        {
+          "name": "Bamya yemeği",
+          "vegetarian": true
+        }
+      ],
+      "calories": 1052
+    },
+    {
+      "date": "2026-12-15",
+      "dishes": [
+        {
+          "name": "Ezogelin çorba",
+          "vegetarian": false
+        },
+        {
+          "name": "Fırında patatesli soslu but",
+          "vegetarian": false
+        },
+        {
+          "name": "Mısırlı pirinç pilavı",
+          "vegetarian": false
+        },
+        {
+          "name": "Mevsim salata",
           "vegetarian": false
         },
         {
@@ -26,51 +52,25 @@
           "vegetarian": true
         }
       ],
-      "calories": 992
+      "calories": 946
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-16",
       "dishes": [
         {
-          "name": "Mercimek çorba",
+          "name": "Bacaklı çorba",
           "vegetarian": false
         },
         {
-          "name": "Kuru fasulye",
+          "name": "Karışık musakka",
           "vegetarian": false
         },
         {
-          "name": "Pirinç pilavı",
+          "name": "Tereyağlı bulgur pilavı",
           "vegetarian": false
         },
         {
-          "name": "Turşu",
-          "vegetarian": false
-        },
-        {
-          "name": "Patates graten",
-          "vegetarian": true
-        }
-      ],
-      "calories": 912
-    },
-    {
-      "date": "2026-12-09",
-      "dishes": [
-        {
-          "name": "Şehriye çorba",
-          "vegetarian": false
-        },
-        {
-          "name": "Körili tavuk",
-          "vegetarian": false
-        },
-        {
-          "name": "Mantı",
-          "vegetarian": false
-        },
-        {
-          "name": "Tahin helva",
+          "name": "Ayran",
           "vegetarian": false
         },
         {
@@ -78,47 +78,47 @@
           "vegetarian": true
         }
       ],
-      "calories": 1000
+      "calories": 1007
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-17",
       "dishes": [
         {
-          "name": "Erenler çorbası",
+          "name": "Ispanak çorba",
           "vegetarian": false
         },
         {
-          "name": "Sebzeli kebap",
+          "name": "Mantarlı et sote",
           "vegetarian": false
         },
         {
-          "name": "Mercimekli bulgur pilavı",
+          "name": "Mantı",
           "vegetarian": false
         },
         {
-          "name": "Tulumba",
+          "name": "Meyve",
           "vegetarian": false
         },
         {
-          "name": "Mantar sote",
+          "name": "Pırasa yemeği",
           "vegetarian": true
         }
       ],
-      "calories": 1217
+      "calories": 1032
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-18",
       "dishes": [
         {
-          "name": "Ezogelin çorba",
+          "name": "Mercimek �orba",
           "vegetarian": false
         },
         {
-          "name": "Girit musakka",
+          "name": "Çökertme kebabı",
           "vegetarian": false
         },
         {
-          "name": "Garnitürlü pirinç pilavı",
+          "name": "Bezelyeli pirinç pilavı",
           "vegetarian": false
         },
         {
@@ -126,11 +126,11 @@
           "vegetarian": false
         },
         {
-          "name": "Karnabahar kızartrma",
+          "name": "Yumurtalı ıspanak",
           "vegetarian": true
         }
       ],
-      "calories": 1008
+      "calories": 1064
     }
   ]
 }
