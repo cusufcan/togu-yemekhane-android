@@ -10,7 +10,8 @@ data class DayPlate(
     val vegetarian: List<Dish>,
 ) {
     /** Haftalık satırın başlığı: ana yemek, o yoksa listedeki ilk yemek. */
-    val title: String? get() = (main ?: others.firstOrNull() ?: vegetarian.firstOrNull())?.name
+    val featured: Dish? get() = main ?: others.firstOrNull() ?: vegetarian.firstOrNull()
+    val title: String? get() = featured?.name
 
     /** Başlığın altındaki satır: başlıkta olmayan, vejetaryen olmayan yemekler. */
     val rest: List<Dish> get() = if (main != null) others else others.drop(1)

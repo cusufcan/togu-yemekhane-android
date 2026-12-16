@@ -88,4 +88,9 @@
         <item quantity="one">Served on %1$d day, last: %2$s</item>
         <item quantity="other">Served on %1$d days, last: %2$s</item>
     </plurals>
+    <string name="dish_details_action">Show dish details</string>
+    <string name="dish_description_pending">A sourced description is not available for this dish yet.</string>
+    <string name="dish_recipe_and_photos">Recipe and example photos</string>
+    <string name="dish_source_failed">The link could not be opened.</string>
+    <string name="dish_back_to_day">Back to day menu</string>
 </resources>

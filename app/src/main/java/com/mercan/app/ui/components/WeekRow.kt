@@ -26,6 +26,9 @@ import com.mercan.app.R
 import com.mercan.app.domain.WeekMenu
 import com.mercan.app.domain.plate
 import com.mercan.app.domain.shownDates
+import com.mercan.app.ui.dish.DishIcon
+import com.mercan.app.ui.dish.DishRole
+import com.mercan.app.ui.dish.presentation
 import java.time.LocalDate
 
 /** Haftanın bütün günleri. [today] verilirse o günün satırı vurgulanır. */
@@ -73,6 +76,14 @@ private fun WeekRow(week: WeekMenu, date: LocalDate, highlighted: Boolean, onCli
                 style = MaterialTheme.typography.titleLarge,
                 color = content,
             )
+        }
+        plate?.featured?.let { dish ->
+            val role = when {
+                dish == plate.main -> DishRole.MAIN
+                dish.vegetarian -> DishRole.VEGETARIAN
+                else -> DishRole.SIDE
+            }
+            DishIcon(dish.presentation(role), 36.dp)
         }
         Column(Modifier.weight(1f)) {
             Text(

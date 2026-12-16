@@ -23,12 +23,15 @@ import androidx.compose.foundation.text.input.TextFieldState
 import androidx.compose.foundation.text.input.clearText
 import androidx.compose.foundation.text.input.rememberTextFieldState
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.TextButton
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.snapshotFlow
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -52,6 +55,7 @@ import com.mercan.app.R
 import com.mercan.app.domain.DishHit
 import com.mercan.app.domain.WeekMenu
 import com.mercan.app.domain.plate
+import com.mercan.app.ui.components.DayMenuCards
 import com.mercan.app.ui.components.EmptyState
 import com.mercan.app.ui.components.FirstError
 import com.mercan.app.ui.components.SeyirIcon
@@ -61,6 +65,10 @@ import com.mercan.app.ui.components.SeyirScreen
 import com.mercan.app.ui.components.Skeleton
 import com.mercan.app.ui.components.WeekRows
 import com.mercan.app.ui.components.rememberFormats
+import com.mercan.app.ui.dish.DishDescriptionContent
+import com.mercan.app.ui.dish.DishIcon
+import com.mercan.app.ui.dish.DishPresentation
+import com.mercan.app.ui.dish.DishSheet
 import java.time.LocalDate
 import java.time.YearMonth
 
@@ -135,6 +143,7 @@ fun ArchiveScreen(
                 ArchiveRow(
                     title = hit.marked(),
                     subtitle = formats.hit(hit.date),
+                    dish = DishPresentation(hit.dish),
                     onClick = { onOpen(hit.weekStart) },
                 )
             }
@@ -171,7 +180,12 @@ private fun Header(text: String) = Text(
 )
 
 @Composable
-private fun ArchiveRow(title: AnnotatedString, subtitle: String, onClick: () -> Unit) {
+private fun ArchiveRow(
+    title: AnnotatedString,
+    subtitle: String,
+    dish: DishPresentation? = null,
+    onClick: () -> Unit,
+) {
     val scheme = MaterialTheme.colorScheme
     Row(
         modifier = Modifier
@@ -184,6 +198,7 @@ private fun ArchiveRow(title: AnnotatedString, subtitle: String, onClick: () -> 
         horizontalArrangement = Arrangement.spacedBy(14.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
+        dish?.let { DishIcon(it, 36.dp) }
         Column(Modifier.weight(1f)) {
             Text(title, style = MaterialTheme.typography.titleMedium)
             if (subtitle.isNotEmpty()) {
@@ -251,5 +266,27 @@ private fun ClearButton(onClick: () -> Unit) = SeyirIconButton(
 fun ArchiveWeekScreen(onBack: () -> Unit, viewModel: ArchiveWeekViewModel = hiltViewModel()) {
     val state by viewModel.week.collectAsStateWithLifecycle()
     val week = state ?: return
-    SeyirScreen(rememberFormats().range(week), onBack = onBack) { WeekRows(week) }
+    val formats = rememberFormats()
+    var selectedDay by remember(week) { mutableStateOf<LocalDate?>(null) }
+    var selectedDish by remember(selectedDay) { mutableStateOf<DishPresentation?>(null) }
+    SeyirScreen(formats.range(week), onBack = onBack) { WeekRows(week, onDay = { selectedDay = it }) }
+    selectedDay?.let { date ->
+        DishSheet(onDismiss = { selectedDay = null }) {
+            val dish = selectedDish
+            if (dish == null) {
+                Text(formats.day(date), style = MaterialTheme.typography.titleLarge, modifier = Modifier.semantics { heading() })
+                val menu = week.menuOn(date)
+                if (menu == null) {
+                    Text(stringResource(R.string.no_menu_day_title), style = MaterialTheme.typography.bodyLarge)
+                } else {
+                    DayMenuCards(menu) { selectedDish = it }
+                }
+            } else {
+                TextButton(onClick = { selectedDish = null }) {
+                    Text(stringResource(R.string.dish_back_to_day))
+                }
+                DishDescriptionContent(dish)
+            }
+        }
+    }
 }
