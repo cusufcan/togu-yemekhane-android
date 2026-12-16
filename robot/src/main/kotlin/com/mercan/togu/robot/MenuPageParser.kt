@@ -4,6 +4,7 @@ import java.time.DayOfWeek
 import java.time.LocalDate
 import java.time.format.DateTimeFormatter
 import java.time.format.DateTimeParseException
+import java.util.Locale
 import org.jsoup.Jsoup
 import org.jsoup.nodes.Document
 import org.jsoup.nodes.Element
@@ -25,6 +26,9 @@ object MenuPageParser {
     private val vegetarianMark = Regex("""\(\s*\*\s*\)""")
     private val calorieText = Regex("""Toplam Kalori\s*:?\s*(\d+)?""")
     private val whitespace = Regex("""[\s ]+""")
+    private val turkish = Locale.forLanguageTag("tr")
+    private val unpublishedDay = "menü girilmemiş"
+    private val noMenuCells = setOf("", unpublishedDay, "menü yok", "tatil", "resmi tatil", "resmî tatil")
 
     /** Yalnızca üniversite tüm günlerde menünün girilmediğini belirtiyorsa null döner. */
     fun parse(html: String): WeekMenu? {
@@ -35,7 +39,7 @@ object MenuPageParser {
         if (end != start.plusDays(DAY_COUNT - 1L)) fail("Hafta aralığı beklenmedik: $start - $end")
 
         val cells = document.dayCells()
-        if (cells.all { it.text() == "Menü girilmemiş" }) return null
+        if (cells.all { it.statusText() == unpublishedDay }) return null
 
         val week = WeekMenu(
             weekStart = start.toString(),
@@ -64,6 +68,7 @@ object MenuPageParser {
     }
 
     private fun Element.toDay(date: LocalDate): DayMenu {
+        if (statusText() in noMenuCells) return DayMenu(date = date.toString(), dishes = emptyList())
         val lines = lines()
         return DayMenu(
             date = date.toString(),
@@ -72,6 +77,8 @@ object MenuPageParser {
                 ?.groupValues?.get(1)?.toIntOrNull()?.takeIf { it > 0 },
         )
     }
+
+    private fun Element.statusText(): String = text().replace(whitespace, " ").trim().lowercase(turkish)
 
     private fun toDish(line: String): Dish? {
         val name = line.replace(vegetarianMark, " ").replace(whitespace, " ").trim()

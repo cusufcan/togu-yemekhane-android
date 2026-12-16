@@ -60,12 +60,16 @@ class MenuPageParserTest {
     }
 
     @Test
-    fun emptyDayIsKeptWithoutDishes() {
-        val day = readMenu(samplePage(days = listOf("Çorba<hr>Pilav", "", "Tatil", "", ""))).days
+    fun missingAndHolidayDaysAreKeptWithoutDishes() {
+        val placeholders = listOf("", "Tatil", "RESMÎ&nbsp;TATİL", "Menü girilmemiş", "Menü yok")
+        placeholders.forEach { status ->
+            val days = readMenu(samplePage(days = listOf("Çorba<hr>Pilav", status, "Köfte<hr>Pilav", "", ""))).days
 
-        assertTrue(day[1].dishes.isEmpty())
-        assertNull(day[1].calories)
-        assertEquals(listOf(Dish("Tatil")), day[2].dishes)
+            assertEquals("2026-11-24", days[1].date)
+            assertTrue("Yer tutucu: $status", days[1].dishes.isEmpty())
+            assertNull(days[1].calories)
+            assertEquals(listOf(Dish("Köfte"), Dish("Pilav")), days[2].dishes)
+        }
     }
 
     @Test
