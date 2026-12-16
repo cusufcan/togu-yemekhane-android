@@ -75,11 +75,7 @@ fun DishSheet(onDismiss: () -> Unit, content: @Composable ColumnScope.() -> Unit
 
 @Composable
 fun DishDescriptionContent(dish: DishPresentation) {
-    val resources = LocalResources.current
-    val catalogue = remember(resources) {
-        resources.openRawResource(R.raw.dish_details).bufferedReader().use { parseDishDescriptions(it.readText()) }
-    }
-    val details = catalogue[dishKey(dish.name)]
+    val details = rememberDishDescription(dish)
     val turkish = stringResource(R.string.language_tag) == "tr"
     Row(
         horizontalArrangement = Arrangement.spacedBy(12.dp),
@@ -127,7 +123,16 @@ fun DishDescriptionContent(dish: DishPresentation) {
 }
 
 @Composable
-private fun RecipeSource(url: String, source: String) {
+internal fun rememberDishDescription(dish: DishPresentation): DishDescription? {
+    val resources = LocalResources.current
+    val catalogue = remember(resources) {
+        resources.openRawResource(R.raw.dish_details).bufferedReader().use { parseDishDescriptions(it.readText()) }
+    }
+    return catalogue[dishKey(dish.name)]
+}
+
+@Composable
+internal fun RecipeSource(url: String, source: String) {
     val scheme = MaterialTheme.colorScheme
     val uriHandler = LocalUriHandler.current
     val context = LocalContext.current

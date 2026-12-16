@@ -12,9 +12,6 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.remember
-import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
@@ -38,9 +35,6 @@ import com.mercan.app.ui.components.StaleCard
 import com.mercan.app.ui.components.TonalButton
 import com.mercan.app.ui.components.WeekRows
 import com.mercan.app.ui.components.rememberFormats
-import com.mercan.app.ui.dish.DishDescriptionContent
-import com.mercan.app.ui.dish.DishPresentation
-import com.mercan.app.ui.dish.DishSheet
 import java.time.LocalDate
 
 @Composable
@@ -105,7 +99,6 @@ private fun TodayContent(
         }
 
         is MenuState.Current -> {
-            var selectedDish by remember(ui.day) { mutableStateOf<DishPresentation?>(null) }
             val isToday = ui.day == ui.today
             val title = if (isToday) today else formats.weekday(ui.day)
             val subtitle = if (isToday) todayDate else formats.dayMonth(ui.day)
@@ -135,16 +128,13 @@ private fun TodayContent(
                                     modifier = Modifier.padding(top = 36.dp, bottom = 24.dp),
                                 )
                             } else {
-                                DayMenuCards(dayMenu) { selectedDish = it }
+                                DayMenuCards(dayMenu)
                             }
                         }
                     }
                     FreshLine(ui.refresh.lastSuccess, ui.today)
                     if (isToday) widgetHint()
                 }
-            }
-            selectedDish?.let { dish ->
-                DishSheet(onDismiss = { selectedDish = null }) { DishDescriptionContent(dish) }
             }
         }
     }

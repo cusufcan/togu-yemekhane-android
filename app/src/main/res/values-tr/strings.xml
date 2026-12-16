@@ -88,4 +88,7 @@
     <string name="dish_recipe_and_photos">Tarif ve örnek fotoğraflar</string>
     <string name="dish_source_failed">Bağlantı açılamadı.</string>
     <string name="dish_back_to_day">Günün menüsüne dön</string>
+    <string name="dish_hide_details_action">Yemek ayrıntısını gizle</string>
+    <string name="dish_expanded">Açık</string>
+    <string name="dish_collapsed">Kapalı</string>
 </resources>

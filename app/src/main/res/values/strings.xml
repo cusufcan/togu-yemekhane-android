@@ -93,4 +93,7 @@
     <string name="dish_recipe_and_photos">Recipe and example photos</string>
     <string name="dish_source_failed">The link could not be opened.</string>
     <string name="dish_back_to_day">Back to day menu</string>
+    <string name="dish_hide_details_action">Hide dish details</string>
+    <string name="dish_expanded">Expanded</string>
+    <string name="dish_collapsed">Collapsed</string>
 </resources>
