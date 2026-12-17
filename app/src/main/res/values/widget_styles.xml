@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <dimen name="widget_dish_icon_size">34dp</dimen>
     <style name="Widget.Yemekhane.MenuSmall" parent="">
         <item name="android:ellipsize">end</item>
         <item name="android:includeFontPadding">false</item>

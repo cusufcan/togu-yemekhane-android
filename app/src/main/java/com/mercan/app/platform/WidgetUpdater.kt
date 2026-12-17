@@ -12,7 +12,9 @@ import android.view.View
 import android.view.View.MeasureSpec
 import android.widget.RemoteViews
 import android.widget.TextView
+import androidx.annotation.DrawableRes
 import androidx.core.content.ContextCompat
+import androidx.core.view.isVisible
 import com.mercan.app.R
 import com.mercan.app.domain.MenuRepository
 import com.mercan.app.domain.WidgetLines
@@ -23,6 +25,9 @@ import com.mercan.app.domain.plate
 import com.mercan.app.domain.widgetLines
 import com.mercan.app.domain.widgetState
 import com.mercan.app.ui.components.formatsOf
+import com.mercan.app.ui.dish.DishRole
+import com.mercan.app.ui.dish.dishIcon
+import com.mercan.app.ui.dish.presentation
 import dagger.hilt.android.qualifiers.ApplicationContext
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.first
@@ -80,6 +85,7 @@ class WidgetUpdater @Inject constructor(
         val lines: List<String>,
         /** Yer yoksa yan yana yazılır. */
         val sentence: String,
+        @DrawableRes val icon: Int? = null,
     )
 
     private fun content(state: WidgetState, today: LocalDate, localized: Context): Content {
@@ -98,6 +104,7 @@ class WidgetUpdater @Inject constructor(
                     title = plate.title.orEmpty(),
                     lines = plate.rest.map { it.name },
                     sentence = plate.rest.asSentence(),
+                    icon = plate.main?.let { dishIcon(it.presentation(DishRole.MAIN)) },
                 )
             }
             WidgetState.NoMenuToday -> message(R.string.no_menu_today_title, R.string.no_menu_today_body)
@@ -106,7 +113,12 @@ class WidgetUpdater @Inject constructor(
         }
     }
 
-    private data class Measured(val titleSize: Float, val lines: WidgetLines, val stackedFits: Boolean)
+    private data class Measured(
+        val titleSize: Float,
+        val lines: WidgetLines,
+        val stackedFits: Boolean,
+        val showIcon: Boolean,
+    )
 
     /** Seçenekler iki yönün ölçüsünü birlikte verir: dikeyde dar ve uzun, yatayda geniş ve kısa. */
     private fun views(content: Content, options: Bundle, localized: Context): RemoteViews {
@@ -131,12 +143,14 @@ class WidgetUpdater @Inject constructor(
         val fontScale = localized.resources.configuration.fontScale
         val calories = content.calories.takeIf { widthDp >= CALORIES_MIN_WIDTH * fontScale }
         val stacked = content.lines.joinToString("\n")
-        val (titleSize, lines, stackedFits) = measure(content, calories, stacked, widthDp, heightDp, localized)
+        val (titleSize, lines, stackedFits, showIcon) = measure(content, calories, stacked, widthDp, heightDp, localized)
         return RemoteViews(context.packageName, R.layout.widget_menu).apply {
             setTextViewText(R.id.widget_date, content.date)
             setTextViewText(R.id.widget_calories, calories)
             setViewVisibility(R.id.widget_calories, if (calories == null) View.GONE else View.VISIBLE)
             setTextViewText(R.id.widget_title, content.title)
+            setViewVisibility(R.id.widget_dish_icon, if (showIcon) View.VISIBLE else View.GONE)
+            if (showIcon) content.icon?.let { setImageViewResource(R.id.widget_dish_icon, it) }
             setTextViewTextSize(R.id.widget_title, TypedValue.COMPLEX_UNIT_PX, titleSize)
             setInt(R.id.widget_title, "setMaxLines", lines.title)
             setTextViewText(R.id.widget_rest, if (stackedFits) stacked else content.sentence)
@@ -165,6 +179,10 @@ class WidgetUpdater @Inject constructor(
         val plain = context.createConfigurationContext(localized.resources.configuration)
         val density = plain.resources.displayMetrics.density
         val root = View.inflate(plain, R.layout.widget_menu, null)
+        val titleRow = root.findViewById<View>(R.id.widget_title_row)
+        val icon = root.findViewById<View>(R.id.widget_dish_icon).apply {
+            isVisible = content.icon != null
+        }
         val title = root.findViewById<TextView>(R.id.widget_title).apply { text = content.title }
         // Sondaki satır, tek yemekte de satır aralığı ölçülsün diye.
         val sample = (content.lines + "A").joinToString("\n")
@@ -178,22 +196,34 @@ class WidgetUpdater @Inject constructor(
             MeasureSpec.makeMeasureSpec((widthDp * density).toInt(), MeasureSpec.EXACTLY),
             MeasureSpec.makeMeasureSpec(0, MeasureSpec.UNSPECIFIED),
         )
-        measureRoot()
-        // Dar widget'ta uzun kelime ortasından bölünmesin diye başlık küçülür.
+        fun titleLineHeight() = (title.measuredHeight / title.lineCount.coerceAtLeast(1)).coerceAtLeast(1)
+        fun freeHeight() = (heightDp * density).toInt() - (root.measuredHeight - titleRow.measuredHeight - rest.measuredHeight)
         val longestWord = content.title.split(' ').maxOf(title.paint::measureText)
-        if (longestWord > title.measuredWidth) {
+
+        measureRoot()
+        if (icon.isVisible &&
+            (longestWord > title.measuredWidth || title.lineCount > TITLE_MAX_LINES ||
+                maxOf(icon.measuredHeight, title.measuredHeight) > freeHeight())
+        ) {
+            // Dar veya büyük yazılı widget'ta başlık ikon uğruna küçülmesin ya da kesilmesin.
+            icon.isVisible = false
+            measureRoot()
+        }
+        // Dar widget'ta uzun kelime ortasından bölünmesin diye başlık küçülür.
+        if (longestWord > title.measuredWidth && title.measuredWidth > 0) {
             val fitting = floor(title.textSize * title.measuredWidth / longestWord)
             title.setTextSize(TypedValue.COMPLEX_UNIT_PX, fitting)
             measureRoot()
         }
-        val others = root.measuredHeight - title.measuredHeight - rest.measuredHeight
+        val showIcon = icon.isVisible
         val lines = widgetLines(
-            free = (heightDp * density).toInt() - others,
-            titleLine = title.measuredHeight / title.lineCount,
-            titleLines = title.lineCount.coerceAtMost(TITLE_MAX_LINES),
-            restLine = rest.layout.getLineTop(1),
+            free = freeHeight(),
+            titleLine = titleLineHeight(),
+            titleLines = title.lineCount.coerceIn(1, TITLE_MAX_LINES),
+            restLine = rest.layout.getLineTop(1).coerceAtLeast(1),
+            iconHeight = if (showIcon) icon.measuredHeight else 0,
         )
-        return Measured(title.textSize, lines, stackedFits = rest.lineCount - 1 <= lines.rest)
+        return Measured(title.textSize, lines, stackedFits = rest.lineCount - 1 <= lines.rest, showIcon)
     }
 
     private companion object {
