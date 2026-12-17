@@ -13,6 +13,7 @@ There is no server and no user account. A small Kotlin program runs on a schedul
 ## Features
 
 - Today's menu: the main dish, the other dishes, the vegetarian option and calories
+- Illustrated dishes with tap-to-open descriptions and source links
 - The whole week; a day opens in Today
 - Archive of finished weeks, with a search that shows when a dish was served
 - Local menu reminder that stays silent on days without a menu
@@ -24,7 +25,7 @@ A failed download never erases the menu on the device. No account, ads or analyt
 
 ## Screenshots
 
-![Today, Week and Archive screens](.github/images/screens-menu.png)
+![Today’s menu, expanded dish details, Week and Archive](.github/images/screens-menu.png)
 ![Menu reminder, home screen widget and dark theme](.github/images/screens-more.png)
 
 ## How it is built
