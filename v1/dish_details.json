@@ -1,0 +1,203 @@
+{
+    "schemaVersion": 1,
+    "dishes": [
+        {
+            "names": [
+                "Ayran"
+            ],
+            "enName": "ayran",
+            "tr": "Ana malzemesi yoğurt ve su olan geleneksel içecek",
+            "en": "Drink made from yoghurt with soda water and salt, and sometimes also vodka",
+            "source": "https://tr.wikipedia.org/wiki/Ayran"
+        },
+        {
+            "names": [
+                "Bamya yemeği"
+            ],
+            "enName": "Okra stew",
+            "tr": "Bamya taneleri domatesli bir sos içinde pişirilir. Zeytinyağlı ve etli çeşitleri bulunur.",
+            "en": "An okra stew cooked in a tomato-based sauce. Turkish versions include both olive-oil and meat-based preparations.",
+            "source": "https://yemek.com/tarif/bamya-yemegi/"
+        },
+        {
+            "names": [
+                "Bulgur pilavı"
+            ],
+            "enName": "Bulgur pilaf",
+            "tr": "Kırık buğday tanelerinin suyunu çekene kadar pişirilmesiyle hazırlanır. Domatesli ve biberli çeşitleri de vardır.",
+            "en": "A pilaf made by simmering cracked wheat until the grains absorb the cooking liquid. Tomato and pepper are common additions.",
+            "source": "https://yemek.com/tarif/bulgur-pilavi/"
+        },
+        {
+            "names": [
+                "Çikolatalı puding"
+            ],
+            "enName": "Chocolate pudding",
+            "tr": "Süt ve çikolatayla hazırlanan, kaşıkla yenen yumuşak bir tatlıdır. Genellikle soğuk servis edilir.",
+            "en": "A smooth, spoonable chocolate dessert made with milk and usually served chilled.",
+            "source": "https://yemek.com/tarif/pratik-cikolatali-puding/"
+        },
+        {
+            "names": [
+                "Çökertme kebabı"
+            ],
+            "enName": "Çökertme",
+            "tr": "Türk et yemeği",
+            "en": "Turkish meat dish",
+            "source": "https://tr.wikipedia.org/wiki/%C3%87%C3%B6kertme_kebab%C4%B1"
+        },
+        {
+            "names": [
+                "Ezogelin çorba",
+                "Ezogelin çorbası"
+            ],
+            "enName": "Ezogelin soup",
+            "tr": "Kırmızı mercimek, bulgur ve pirinçle yapılan taneli, sıcak bir çorbadır. Genellikle kuru nane ve limonla servis edilir.",
+            "en": "A hearty Turkish soup made with red lentils, bulgur and rice. It is commonly served with dried mint and a squeeze of lemon.",
+            "source": "https://yemek.com/tarif/ezogelin-corbasi/"
+        },
+        {
+            "names": [
+                "Fırın köfte"
+            ],
+            "enName": "Oven-baked köfte",
+            "tr": "Fırında pişirilen, kıymadan şekillendirilmiş köftedir. Tepside sade, domates sosuyla veya patatesle hazırlanabilir.",
+            "en": "Köfte are seasoned patties made from ground meat. This oven-baked version can be served plain, with tomato sauce, or alongside potatoes.",
+            "source": "https://yemek.com/firinda-kofte-tarifleri/"
+        },
+        {
+            "names": [
+                "Hasanpaşa köfte",
+                "Püreli Hasanpaşa köfte"
+            ],
+            "enName": "Hasanpaşa köfte",
+            "tr": "Çanak biçiminde hazırlanan köftenin üstüne patates püresi konur. Fırında pişince püre hafifçe kızarır.",
+            "en": "These Turkish meat patties are shaped like little bowls, topped with mashed potato and baked until the topping lightly browns.",
+            "source": "https://yemek.com/tarif/hasanpasa-koftesi/"
+        },
+        {
+            "names": [
+                "Kazandibi"
+            ],
+            "enName": "Kazandibi milk pudding",
+            "tr": "Tepsinin tabanında kızartılan bir sütlü tatlıdır. Servis edildiğinde kahverengi yüzeyi görülür.",
+            "en": "A Turkish milk pudding caramelized against the bottom of a pan. It is served with the browned surface visible.",
+            "source": "https://yemek.com/tarif/kazandibi/"
+        },
+        {
+            "names": [
+                "Kuru fasulye"
+            ],
+            "enName": "White bean stew",
+            "tr": "Kuru beyaz fasulye domatesli veya salçalı bir sos içinde yumuşayana kadar pişirilir. Pilavla sık servis edilir.",
+            "en": "Dried white beans simmered until tender in a tomato-based sauce. The stew is often served with rice pilaf.",
+            "source": "https://yemek.com/tarif/kuru-fasulye-1/"
+        },
+        {
+            "names": [
+                "Makarna"
+            ],
+            "enName": "pasta",
+            "tr": "Geleneksel İtalyan yiyeceği",
+            "en": "Italian food made from flour, eggs and water and shaped in different forms, usually cooked and served with a sauce",
+            "source": "https://tr.wikipedia.org/wiki/Makarna"
+        },
+        {
+            "names": [
+                "Mantar çorba",
+                "Mantar çorbası",
+                "Kremalı mantar çorba"
+            ],
+            "enName": "Mushroom soup",
+            "tr": "Doğranmış mantarla yapılan sıcak bir çorbadır. Kremalı tarifler daha yoğun ve yumuşak bir kıvama sahiptir.",
+            "en": "A warm mushroom soup often served with pieces of mushroom. Creamy versions have a thicker, smoother broth.",
+            "source": "https://yemek.com/tarif/mantar-corbasi/"
+        },
+        {
+            "names": [
+                "Mantı"
+            ],
+            "enName": "manti",
+            "tr": "Genellikle kıyma ile hazırlanan içli hamur işi yemek",
+            "en": "Dish",
+            "source": "https://tr.wikipedia.org/wiki/Mant%C4%B1"
+        },
+        {
+            "names": [
+                "Mercimek çorba",
+                "Mercimek çorbası",
+                "Mercimek �orba"
+            ],
+            "enName": "Lentil soup",
+            "tr": "Kırmızı mercimeğin iyice yumuşayana kadar pişirilmesiyle yapılır. Genellikle pürüzsüz kıvamda ve limonla servis edilir.",
+            "en": "A warm red lentil soup, often blended until smooth and served with lemon.",
+            "source": "https://yemek.com/tarif/mercimek-corbasi/"
+        },
+        {
+            "names": [
+                "Meyve"
+            ],
+            "enName": "fruit",
+            "tr": "Çiğ halde yenilebilir gıda",
+            "en": "Typically sweet and/or sour, edible part/s of a plant that resembles seed-bearing fruit",
+            "source": "https://tr.wikipedia.org/wiki/Meyve"
+        },
+        {
+            "names": [
+                "Patates graten",
+                "Patetes graten"
+            ],
+            "enName": "Potato gratin",
+            "tr": "İnce patates dilimleri kremalı bir sosla fırında pişirilir. Üstü kızarırken içi yumuşak kalır.",
+            "en": "Thinly sliced potatoes are baked in a creamy sauce until soft inside with a golden top.",
+            "source": "https://yemek.com/tarif/patates-graten/"
+        },
+        {
+            "names": [
+                "Pirinç pilavı"
+            ],
+            "enName": "Rice pilaf",
+            "tr": "Pirinç suyunu çekene kadar pişirilir ve taneli bir garnitür olarak servis edilir. Şehriyeli çeşitleri de vardır.",
+            "en": "Rice cooked by absorbing its cooking liquid, served as a side with distinct grains. Some versions add toasted vermicelli.",
+            "source": "https://yemek.com/tarif/pirinc-pilavi/"
+        },
+        {
+            "names": [
+                "Turşu"
+            ],
+            "enName": "torshi",
+            "tr": "Gıda saklama yöntemi",
+            "en": "Pickled vegetables",
+            "source": "https://tr.wikipedia.org/wiki/Tur%C5%9Fu"
+        },
+        {
+            "names": [
+                "Yoğurt"
+            ],
+            "enName": "yogurt",
+            "tr": "Sütün bakteriyel fermantasyonu ile elde edilen besin",
+            "en": "Food produced by bacterial fermentation of milk",
+            "source": "https://tr.wikipedia.org/wiki/Yo%C4%9Furt"
+        }
+    ],
+    "uncheckedUntil": {
+        "bacakli corba": "2027-01-16",
+        "bezelyeli pirinc pilavi": "2027-01-16",
+        "firinda patatesli soslu but": "2027-01-16",
+        "gul boregi": "2027-01-16",
+        "ispanak corba": "2027-01-16",
+        "karisik musakka": "2027-01-16",
+        "korili tavuk": "2027-01-16",
+        "mantarli et sote": "2027-01-16",
+        "mevsim salata": "2027-01-16",
+        "misirli pirinc pilavi": "2027-01-16",
+        "misket kofte": "2027-01-16",
+        "pirasa yemegi": "2027-01-16",
+        "sehriye corba": "2027-01-16",
+        "tahin helva": "2027-01-16",
+        "taze fasulye": "2027-01-16",
+        "tereyagli bulgur pilavi": "2027-01-16",
+        "yayla corba": "2027-01-16",
+        "yumurtali ispanak": "2027-01-16"
+    }
+}
