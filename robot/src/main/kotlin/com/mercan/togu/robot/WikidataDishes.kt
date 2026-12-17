@@ -11,7 +11,6 @@ import java.time.Duration
 import java.util.Locale
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.Json
-import kotlinx.serialization.json.JsonObject
 
 internal class WikidataDishes {
     private val client = HttpClient.newBuilder().connectTimeout(Duration.ofSeconds(8)).build()
@@ -24,14 +23,36 @@ internal class WikidataDishes {
             .header("User-Agent", "TOGUYemekhaneBot/1.0 (https://github.com/cusufcan/togu-yemekhane-android)")
             .timeout(Duration.ofSeconds(12))
             .build()
-        val response = client.send(request, HttpResponse.BodyHandlers.ofString())
-        if (response.statusCode() != 200) throw IOException("Wikidata HTTP ${response.statusCode()}")
-        return readWikidataDishes(response.body(), names)
+        var attempt = 1
+        while (true) {
+            try {
+                val response = client.send(request, HttpResponse.BodyHandlers.ofString())
+                val status = response.statusCode()
+                if (status != 200) {
+                    val retryAfter = response.headers().firstValue("Retry-After").orElse("").toLongOrNull()
+                    throw WikidataException("HTTP $status", status == 429 || status in 500..599, retryAfter)
+                }
+                return readWikidataDishes(response.body(), names)
+            } catch (e: IOException) {
+                if (attempt == 3 || (e is WikidataException && !e.retryable)) throw e
+                val delay = (e as? WikidataException)?.retryAfter ?: (attempt * 5L)
+                if (delay > 60) throw e
+                attempt++
+                println("Wikidata: ${e.message}. Yeni deneme: $attempt/3.")
+                Thread.sleep(delay.coerceAtLeast(1) * 1000)
+            }
+        }
     }
 }
 
 @Serializable
-private data class Response(val entities: Map<String, Entity>? = null, val error: JsonObject? = null)
+private data class Response(val entities: Map<String, Entity>? = null, val error: ApiError? = null)
+
+@Serializable
+private data class ApiError(val code: String, val info: String? = null)
+
+private class WikidataException(message: String, val retryable: Boolean, val retryAfter: Long? = null) :
+    IOException(message)
 
 @Serializable
 private data class Entity(
@@ -51,8 +72,11 @@ private val food = Regex(
 
 internal fun readWikidataDishes(body: String, requested: List<String>): List<DishDescription> {
     val response = wikidataJson.decodeFromString<Response>(body)
-    val entities = response.entities?.takeIf { response.error == null }
-        ?: throw IOException("Wikidata eşleşme sorgusu tamamlanamadı")
+    response.error?.let {
+        val message = listOfNotNull(it.code, it.info?.take(160)).joinToString(" · ")
+        throw WikidataException(message, it.code in setOf("maxlag", "ratelimited", "readonly"))
+    }
+    val entities = response.entities ?: throw WikidataException("Yanıtta yemek eşleşmeleri yok", false)
     val named = requested.associateBy(::dishKey)
     return entities.mapNotNull { (id, entity) ->
         if (!id.startsWith("Q")) return@mapNotNull null

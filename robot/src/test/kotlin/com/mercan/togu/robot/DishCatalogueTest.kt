@@ -49,11 +49,26 @@ class DishCatalogueTest {
     }
 
     @Test
+    fun firstLookupFailureStillPublishesTheVerifiedSeed() {
+        val root = folder.root.toPath()
+        MenuStore(root).save(WeekMenu("2026-12-14", "2026-12-14", listOf(
+            DayMenu("2026-12-14", listOf(Dish("Yeni yemek"))),
+        )))
+        assertThrows(IOException::class.java) {
+            DishCatalogue(root, { throw IOException("kaynak kapalı") }).enrich()
+        }
+        val published = Json.decodeFromString<DishDetails>(root.resolve("v1/dish_details.json").readText())
+        assertTrue(published.dishes.any { "Fırın köfte" in it.names })
+        assertTrue(published.uncheckedUntil.isEmpty())
+    }
+
+    @Test
     fun requiresAnExactTitleAndFoodDescription() {
         assertTrue(readWikidataDishes(response, listOf("Tavuklu keşkek", "Tokat")).isEmpty())
-        assertThrows(IOException::class.java) {
+        val failure = assertThrows(IOException::class.java) {
             readWikidataDishes("""{"error":{"code":"maxlag"}}""", listOf("Keşkek"))
         }
+        assertEquals("maxlag", failure.message)
     }
 
     private val response = """
