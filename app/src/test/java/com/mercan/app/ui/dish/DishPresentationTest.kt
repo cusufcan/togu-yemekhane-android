@@ -1,6 +1,9 @@
 package com.mercan.app.ui.dish
 
 import com.mercan.app.R
+import com.mercan.app.domain.DishDescription
+import com.mercan.app.domain.dishKey
+import com.mercan.app.domain.parseDishDescriptions
 import java.io.File
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotNull
@@ -9,6 +12,17 @@ import org.junit.Assert.assertTrue
 import org.junit.Test
 
 class DishPresentationTest {
+    @Test
+    fun liveDescriptionsUseTheArchiveNameAndIgnoreLookupMetadata() {
+        val descriptions = parseDishDescriptions("""
+            {"schemaVersion":1,"uncheckedUntil":{"yeni yemek":"2027-01-17"},"dishes":[
+              {"names":["Keşkek"],"enName":"Kashkak","tr":"Geleneksel yemek",
+               "en":"Meat and grain stew","source":"https://tr.wikipedia.org/wiki/Ke%C5%9Fkek"}]}
+        """.trimIndent())
+        assertEquals("Meat and grain stew", descriptions.getValue(dishKey("KEŞKEK")).text(false))
+        assertEquals("tr.wikipedia.org", descriptions.getValue(dishKey("KEŞKEK")).sourceHost)
+    }
+
     @Test
     fun normalizesKnownNamesAndTheirVariants() {
         assertEquals(R.drawable.dish_hasanpasa, dishIcon(DishPresentation("PÜRELİ HASANPAŞA KÖFTE")))

@@ -24,12 +24,11 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.SheetValue
 import androidx.compose.material3.rememberBottomSheetState
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.remember
+import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.platform.LocalResources
 import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
@@ -39,6 +38,8 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import com.mercan.app.R
+import com.mercan.app.domain.DishDescription
+import com.mercan.app.domain.dishKey
 import com.mercan.app.ui.components.SeyirIcon
 import com.mercan.app.ui.theme.LocalSeyirColors
 
@@ -75,7 +76,7 @@ fun DishSheet(onDismiss: () -> Unit, content: @Composable ColumnScope.() -> Unit
 
 @Composable
 fun DishDescriptionContent(dish: DishPresentation) {
-    val details = rememberDishDescription(dish)
+    val details = dishDescription(dish)
     val turkish = stringResource(R.string.language_tag) == "tr"
     Row(
         horizontalArrangement = Arrangement.spacedBy(12.dp),
@@ -123,13 +124,10 @@ fun DishDescriptionContent(dish: DishPresentation) {
 }
 
 @Composable
-internal fun rememberDishDescription(dish: DishPresentation): DishDescription? {
-    val resources = LocalResources.current
-    val catalogue = remember(resources) {
-        resources.openRawResource(R.raw.dish_details).bufferedReader().use { parseDishDescriptions(it.readText()) }
-    }
-    return catalogue[dishKey(dish.name)]
-}
+internal fun dishDescription(dish: DishPresentation): DishDescription? =
+    LocalDishDescriptions.current[dishKey(dish.name)]
+
+internal val LocalDishDescriptions = staticCompositionLocalOf<Map<String, DishDescription>> { emptyMap() }
 
 @Composable
 internal fun RecipeSource(url: String, source: String) {
@@ -153,7 +151,8 @@ internal fun RecipeSource(url: String, source: String) {
     ) {
         SeyirIcon(R.drawable.ic_seyir_camera, tint = scheme.primary)
         Column(Modifier.weight(1f)) {
-            Text(stringResource(R.string.dish_recipe_and_photos), style = MaterialTheme.typography.titleSmall)
+            val label = if (source == "yemek.com") R.string.dish_recipe_and_photos else R.string.dish_source
+            Text(stringResource(label), style = MaterialTheme.typography.titleSmall)
             Text(source, style = MaterialTheme.typography.bodySmall, color = scheme.onSurfaceVariant)
         }
         SeyirIcon(R.drawable.ic_seyir_next, tint = scheme.onSurfaceVariant)

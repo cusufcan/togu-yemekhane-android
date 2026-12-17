@@ -20,6 +20,8 @@ class HttpMenuApi @Inject constructor(
 
     override suspend fun archive(): List<WeekMenu> = withContext(io) { parseArchive(get("archive.json")) }
 
+    internal suspend fun dishDetails(): String = withContext(io) { get("dish_details.json") }
+
     private fun get(path: String): String {
         val connection = URL(BASE_URL + path).openConnection() as HttpURLConnection
         connection.connectTimeout = TIMEOUT_MS

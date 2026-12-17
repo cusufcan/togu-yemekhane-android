@@ -63,6 +63,10 @@ jobs:
           # Zamanlanmış koşularda olay verisi farklı olduğu için depo adı ortamdan alınır.
           BASE="https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}"
           curl -fsS --max-time 30 -o live.json "$BASE/v1/archive.json" || true
+          if [ -f data/v1/dish_details.json ]; then
+            curl -fsS --max-time 30 -o live-dishes.json "$BASE/v1/dish_details.json" || true
+            cmp -s live-dishes.json data/v1/dish_details.json || exit 0
+          fi
           if cmp -s live.json data/v1/archive.json; then echo "fresh=true" >> "$GITHUB_OUTPUT"; fi
 
       - uses: actions/upload-pages-artifact@v5

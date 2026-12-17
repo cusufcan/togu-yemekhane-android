@@ -87,6 +87,7 @@
     <string name="dish_details_action">Yemek ayrıntısını göster</string>
     <string name="dish_description_pending">Bu yemek için kaynaklı açıklama henüz hazır değil.</string>
     <string name="dish_recipe_and_photos">Tarif ve örnek fotoğraflar</string>
+    <string name="dish_source">Kaynak</string>
     <string name="dish_source_failed">Bağlantı açılamadı.</string>
     <string name="dish_back_to_day">Günün menüsüne dön</string>
     <string name="dish_hide_details_action">Yemek ayrıntısını gizle</string>

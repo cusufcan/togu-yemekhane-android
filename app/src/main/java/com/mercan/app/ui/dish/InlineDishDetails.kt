@@ -35,7 +35,7 @@ private val DishWords = Regex("""\S+\s*""")
 
 @Composable
 fun InlineDishDetails(dish: DishPresentation, contentColor: Color) {
-    val details = rememberDishDescription(dish)
+    val details = dishDescription(dish)
     val turkish = stringResource(R.string.language_tag) == "tr"
     val resolver = LocalContext.current.contentResolver
     val animateText = remember(resolver) {

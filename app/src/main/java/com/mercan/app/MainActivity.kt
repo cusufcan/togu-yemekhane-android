@@ -8,6 +8,7 @@ import androidx.appcompat.app.AppCompatActivity
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.SideEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Modifier
@@ -17,8 +18,10 @@ import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
 import androidx.core.view.WindowCompat
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.lifecycleScope
+import com.mercan.app.data.DishDescriptionsRepository
 import com.mercan.app.platform.WidgetUpdater
 import com.mercan.app.ui.AppViewModel
+import com.mercan.app.ui.dish.LocalDishDescriptions
 import com.mercan.app.ui.navigation.AppNavHost
 import com.mercan.app.ui.theme.YemekhaneTheme
 import dagger.hilt.android.AndroidEntryPoint
@@ -30,6 +33,12 @@ class MainActivity : AppCompatActivity() {
     private val viewModel: AppViewModel by viewModels()
 
     @Inject lateinit var widgets: WidgetUpdater
+    @Inject internal lateinit var dishDescriptions: DishDescriptionsRepository
+
+    override fun onStart() {
+        super.onStart()
+        lifecycleScope.launch { dishDescriptions.refresh() }
+    }
 
     override fun onCreate(savedInstanceState: Bundle?) {
         val splash = installSplashScreen()
@@ -40,11 +49,14 @@ class MainActivity : AppCompatActivity() {
         lifecycleScope.launch { widgets.update(this@MainActivity) }
         setContent {
             val settings by viewModel.settings.collectAsStateWithLifecycle()
+            val descriptions by dishDescriptions.entries.collectAsStateWithLifecycle()
             settings?.let {
                 YemekhaneTheme(it.theme) {
                     BarIcons()
                     Surface(Modifier.fillMaxSize(), color = MaterialTheme.colorScheme.surface) {
-                        AppNavHost(viewModel)
+                        CompositionLocalProvider(LocalDishDescriptions provides descriptions) {
+                            AppNavHost(viewModel)
+                        }
                     }
                 }
             }

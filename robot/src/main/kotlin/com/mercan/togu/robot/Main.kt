@@ -6,6 +6,8 @@ import java.net.http.HttpRequest
 import java.net.http.HttpResponse
 import java.nio.file.Path
 import java.time.Duration
+import kotlinx.serialization.SerializationException
+import java.io.IOException
 import kotlin.system.exitProcess
 
 private const val MENU_URL = "https://sosyaltesisler.gop.edu.tr/yemekhane_menu.aspx"
@@ -21,6 +23,13 @@ fun main(args: Array<String>) {
         }
         val changed = MenuStore(output).save(week)
         println("${week.weekStart} haftası: ${if (changed) "güncellendi" else "değişiklik yok"}")
+        try {
+            DishCatalogue(output, WikidataDishes()::find).enrich()
+        } catch (e: IOException) {
+            System.err.println("Yemek açıklamaları yenilenemedi: ${e.message}")
+        } catch (e: SerializationException) {
+            System.err.println("Yemek açıklaması verisi okunamadı: ${e.message}")
+        }
     } catch (e: MenuPageException) {
         // Hata kodu iş akışını kırmızı yapar; yayındaki dosyalara dokunulmamıştır.
         System.err.println("Menü okunamadı: ${e.message}")
