@@ -72,6 +72,7 @@
     <string name="widget_hint_title">Menü ana ekranında dursun</string>
     <string name="widget_hint_body">Uygulamayı açmadan bugünün yemeğini gör.</string>
     <string name="widget_add">Widget ekle</string>
+    <string name="widget_added">Widget ana ekrana eklendi</string>
     <string name="action_close">Kapat</string>
     <string name="widget_calories">%1$s kcal</string>
     <string name="widget_weekend_body">Yeni hafta pazartesi başlıyor.</string>

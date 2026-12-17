@@ -1,8 +1,10 @@
 package com.mercan.app.platform
 
+import android.app.PendingIntent
 import android.appwidget.AppWidgetManager
 import android.content.ComponentName
 import android.content.Context
+import android.content.Intent
 import android.os.Build
 
 /** Widget'ı uygulamanın içinden ana ekrana ekleme. Pencereyi Android açar, son sözü kullanıcı söyler. */
@@ -15,7 +17,14 @@ object WidgetPin {
         context.manager()?.getAppWidgetIds(context.widget())?.isNotEmpty() == true
 
     fun request(context: Context) {
-        if (Build.VERSION.SDK_INT >= 26) context.manager()?.requestPinAppWidget(context.widget(), null, null)
+        if (Build.VERSION.SDK_INT < 26) return
+        val onAdded = PendingIntent.getBroadcast(
+            context,
+            0,
+            Intent(context, MenuWidget::class.java).setAction(MenuWidget.ACTION_PINNED),
+            PendingIntent.FLAG_IMMUTABLE,
+        )
+        context.manager()?.requestPinAppWidget(context.widget(), null, onAdded)
     }
 
     /** Ana ekran widget'ı olmayan cihazda null. */

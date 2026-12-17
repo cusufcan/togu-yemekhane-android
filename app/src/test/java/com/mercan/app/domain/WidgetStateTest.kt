@@ -65,18 +65,6 @@ class WidgetStateTest {
         assertEquals(WidgetLines(title = 1, rest = 0), lines(free = -10, titleLines = 1))
     }
 
-    @Test
-    fun iconHeightIsReservedForTheTitleRow() {
-        assertEquals(
-            WidgetLines(title = 1, rest = 1),
-            widgetLines(free = 70, titleLine = 30, titleLines = 1, restLine = 20, iconHeight = 40),
-        )
-        assertEquals(
-            WidgetLines(title = 2, rest = 1),
-            widgetLines(free = 90, titleLine = 30, titleLines = 2, restLine = 20, iconHeight = 40),
-        )
-    }
-
     private fun lines(free: Int, titleLines: Int) =
         widgetLines(free, titleLine = 30, titleLines = titleLines, restLine = 20)
 }

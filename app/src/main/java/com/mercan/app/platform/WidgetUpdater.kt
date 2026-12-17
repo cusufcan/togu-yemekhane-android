@@ -10,6 +10,7 @@ import android.os.Bundle
 import android.util.TypedValue
 import android.view.View
 import android.view.View.MeasureSpec
+import android.view.ViewGroup.MarginLayoutParams
 import android.widget.RemoteViews
 import android.widget.TextView
 import androidx.annotation.DrawableRes
@@ -179,7 +180,7 @@ class WidgetUpdater @Inject constructor(
         val plain = context.createConfigurationContext(localized.resources.configuration)
         val density = plain.resources.displayMetrics.density
         val root = View.inflate(plain, R.layout.widget_menu, null)
-        val titleRow = root.findViewById<View>(R.id.widget_title_row)
+        val menuRow = root.findViewById<View>(R.id.widget_menu_row)
         val icon = root.findViewById<View>(R.id.widget_dish_icon).apply {
             isVisible = content.icon != null
         }
@@ -197,13 +198,15 @@ class WidgetUpdater @Inject constructor(
             MeasureSpec.makeMeasureSpec(0, MeasureSpec.UNSPECIFIED),
         )
         fun titleLineHeight() = (title.measuredHeight / title.lineCount.coerceAtLeast(1)).coerceAtLeast(1)
-        fun freeHeight() = (heightDp * density).toInt() - (root.measuredHeight - titleRow.measuredHeight - rest.measuredHeight)
+        fun freeHeight() = (heightDp * density).toInt() - (root.measuredHeight - menuRow.measuredHeight)
+        val restMargin = (rest.layoutParams as MarginLayoutParams).topMargin
         val longestWord = content.title.split(' ').maxOf(title.paint::measureText)
 
         measureRoot()
         if (icon.isVisible &&
             (longestWord > title.measuredWidth || title.lineCount > TITLE_MAX_LINES ||
-                maxOf(icon.measuredHeight, title.measuredHeight) > freeHeight())
+                icon.measuredHeight > freeHeight() ||
+                title.measuredHeight + rest.layout.getLineTop(rest.lineCount - 1) + restMargin > freeHeight())
         ) {
             // Dar veya büyük yazılı widget'ta başlık ikon uğruna küçülmesin ya da kesilmesin.
             icon.isVisible = false
@@ -215,15 +218,13 @@ class WidgetUpdater @Inject constructor(
             title.setTextSize(TypedValue.COMPLEX_UNIT_PX, fitting)
             measureRoot()
         }
-        val showIcon = icon.isVisible
         val lines = widgetLines(
-            free = freeHeight(),
+            free = freeHeight() - restMargin,
             titleLine = titleLineHeight(),
             titleLines = title.lineCount.coerceIn(1, TITLE_MAX_LINES),
             restLine = rest.layout.getLineTop(1).coerceAtLeast(1),
-            iconHeight = if (showIcon) icon.measuredHeight else 0,
         )
-        return Measured(title.textSize, lines, stackedFits = rest.lineCount - 1 <= lines.rest, showIcon)
+        return Measured(title.textSize, lines, stackedFits = rest.lineCount - 1 <= lines.rest, showIcon = icon.isVisible)
     }
 
     private companion object {

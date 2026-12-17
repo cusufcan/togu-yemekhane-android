@@ -36,11 +36,10 @@ data class WidgetLines(val title: Int, val rest: Int)
 /**
  * Widget'a sığan satır sayıları; yarım satır görünmesin diye önceden hesaplanır. [free] başlıkla
  * yemeklere kalan yükseklik, [titleLines] başlığın istediği satır sayısıdır.
- * [iconHeight] başlık satırının asgari yüksekliğidir; ölçüler pikseldir.
+ * Ölçüler pikseldir.
  */
-fun widgetLines(free: Int, titleLine: Int, titleLines: Int, restLine: Int, iconHeight: Int = 0): WidgetLines {
+fun widgetLines(free: Int, titleLine: Int, titleLines: Int, restLine: Int): WidgetLines {
     val title = titleLines.coerceAtMost(free / titleLine).coerceAtLeast(1)
-    val titleRow = maxOf(iconHeight, title * titleLine)
-    val rest = ((free - titleRow) / restLine).coerceAtLeast(0)
+    val rest = ((free - title * titleLine) / restLine).coerceAtLeast(0)
     return WidgetLines(title, rest)
 }
