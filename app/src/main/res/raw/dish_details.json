@@ -84,6 +84,1133 @@
       "tr": "Kuru beyaz fasulye domatesli veya salçalı bir sos içinde yumuşayana kadar pişirilir. Pilavla sık servis edilir.",
       "en": "Dried white beans simmered until tender in a tomato-based sauce. The stew is often served with rice pilaf.",
       "source": "https://yemek.com/tarif/kuru-fasulye-1/"
+    },
+    {
+      "names": ["Ankara tava"],
+      "enName": "Ankara tava",
+      "tr": "Etle birlikte pişirilen Ankara usulü pilavdır. Arpa şehriyeli ve pirinçli yorumları vardır.",
+      "en": "An Ankara-style pilaf cooked with meat. Versions use orzo or rice.",
+      "source": "https://yemek.com/tarif/ankara-tava/"
+    },
+    {
+      "names": ["Aşçıbaşı çorba"],
+      "enName": "Aşçıbaşı soup",
+      "tr": "Mercimek ve tavukla hazırlanan, şehriyeyle doyuruculuk kazanan sıcak çorbadır.",
+      "en": "A warming soup made with lentils, chicken and vermicelli.",
+      "source": "https://yemek.com/tarif/ascibasi-corbasi/"
+    },
+    {
+      "names": ["Bacaklı çorba"],
+      "enName": "Bacaklı soup",
+      "tr": "Tokat usulü bu çorbada yeşil mercimek, ince kesilmiş hamurla birlikte pişirilir.",
+      "en": "A Tokat-style soup of green lentils and strips of homemade dough.",
+      "source": "https://yemek.com/tarif/bacakli-corba/"
+    },
+    {
+      "names": ["Bahçıvan kebabı"],
+      "enName": "Bahçıvan kebab",
+      "tr": "Kuşbaşı et, farklı sebzelerle birlikte pişirilerek sulu bir yemek hazırlanır.",
+      "en": "Diced meat cooked with mixed vegetables in a stew.",
+      "source": "https://yemek.com/tarif/bahcivan-kebabi/"
+    },
+    {
+      "names": ["Baklava"],
+      "enName": "Baklava",
+      "tr": "İnce hamur katları, yemiş ve şerbetle hazırlanan bir tatlıdır.",
+      "en": "Thin pastry layers filled with nuts and soaked in syrup.",
+      "source": "https://tr.wikipedia.org/wiki/Baklava"
+    },
+    {
+      "names": ["Barbunya pilaki"],
+      "enName": "Barbunya pilaki",
+      "tr": "Barbunya fasulyesi, soğan ve sebzelerle zeytinyağında pişirilir. Genellikle ılık ya da soğuk sunulur.",
+      "en": "Borlotti beans cooked with vegetables and olive oil, usually served warm or chilled.",
+      "source": "https://yemek.com/tarif/barbunya-pilaki/"
+    },
+    {
+      "names": ["Barbunya piyaz", "Barbunya piyazı"],
+      "enName": "Borlotti bean piyaz",
+      "tr": "Haşlanmış barbunya, doğranmış sebzeler ve ekşili sosla salata olarak sunulur.",
+      "en": "A salad of cooked borlotti beans, chopped vegetables and a tangy dressing.",
+      "source": "https://yemek.com/tarif/barbunya-piyazi/"
+    },
+    {
+      "names": ["Beşamel soslu tavuk"],
+      "enName": "Chicken with béchamel",
+      "tr": "Tavuk, un ve sütle hazırlanan beşamel sosla kaplanıp fırınlanır.",
+      "en": "Chicken baked with a creamy milk-and-flour béchamel sauce.",
+      "source": "https://yemek.com/tarif/besamel-soslu-tavuk/"
+    },
+    {
+      "names": ["Bezelyeli pirinç pilavı"],
+      "enName": "Rice pilaf with peas",
+      "tr": "Bezelye taneleriyle pişirilen pirinç pilavıdır.",
+      "en": "Rice pilaf cooked with green peas.",
+      "source": "https://yemek.com/tarif/bezelyeli-pilav/"
+    },
+    {
+      "names": ["Bülbül yuvası"],
+      "enName": "Bülbül yuvası pastry",
+      "tr": "Yuva biçimindeki hamur fırınlanır ve şerbetlenir. Ortasına ceviz veya fıstık konabilir.",
+      "en": "Ring-shaped syrup pastry with a nest-like centre filled with nuts.",
+      "source": "https://yemek.com/tarif/bulbul-yuvasi/"
+    },
+    {
+      "names": ["Cacık"],
+      "enName": "Cacık",
+      "tr": "Yoğurt, salatalık ve çoğu tarifte sarımsakla hazırlanan serin bir eşlikçidir. Kıvamı suyla ayarlanabilir.",
+      "en": "A chilled accompaniment made with yogurt, cucumber and often garlic. It can be thinned with water.",
+      "source": "https://yemek.com/tarif/cacik/"
+    },
+    {
+      "names": ["Çeşmi nigar çorbası"],
+      "enName": "Çeşmi nigar soup",
+      "tr": "Kırmızı mercimek çorbasına sütlü ve yumurtalı terbiye eklenen bir yorumdur.",
+      "en": "A red lentil soup enriched with a milk-and-egg liaison.",
+      "source": "https://yemek.com/tarif/cesmi-nigar-corbasi/"
+    },
+    {
+      "names": ["Cevizli peynirli erişte", "Peynirli cevizli erişte"],
+      "enName": "Erişte with cheese and walnuts",
+      "tr": "Şerit biçimindeki erişte, ufalanmış peynir ve cevizle karıştırılır.",
+      "en": "Turkish egg noodles tossed with crumbled cheese and walnuts.",
+      "source": "https://yemek.com/tarif/peynirli-cevizli-eriste/"
+    },
+    {
+      "names": ["Çiftlik kebabı", "Çiftlik kebap"],
+      "enName": "Çiftlik kebab",
+      "tr": "Kuşbaşı etle sebzelerin birlikte pişirildiği bir kebap çeşididir.",
+      "en": "A Turkish kebab dish of diced meat cooked with vegetables.",
+      "source": "https://yemek.com/tarif/ciftlik-kebabi/"
+    },
+    {
+      "names": ["Çiftlik köfte"],
+      "enName": "Farmhouse köfte",
+      "tr": "Kıymadan hazırlanan köftenin sebzelerle birlikte pişirilen bir çeşididir.",
+      "en": "Seasoned minced-meat patties cooked with vegetables.",
+      "source": "https://yemek.com/tarif/ciftlik-kofte/"
+    },
+    {
+      "names": ["Çoban salata"],
+      "enName": "Shepherd’s salad",
+      "tr": "Domates, salatalık, biber ve soğanın küçük doğrandığı, ekşili sosla sunulan salatadır.",
+      "en": "A chopped salad of tomato, cucumber, pepper and onion with a tangy dressing.",
+      "source": "https://yemek.com/tarif/coban-salatasi/"
+    },
+    {
+      "names": ["Cordon blue"],
+      "enName": "Cordon bleu",
+      "tr": "İçine peynir ve şarküteri ürünü sarılan et ya da tavuk, pane kaplamayla pişirilir.",
+      "en": "Meat or chicken wrapped around cheese and cured meat, then cooked in a breaded coating.",
+      "source": "https://yemek.com/tarif/cordon-bleu/"
+    },
+    {
+      "names": ["Domates çorba", "Domates çorbası"],
+      "enName": "Tomato soup",
+      "tr": "Domatesin pişirilip pürüzsüzleştirildiği çorbadır. Un veya sütle kıvam verilen tarifleri de vardır.",
+      "en": "A smooth soup made from cooked tomatoes. Some versions use flour or milk for body.",
+      "source": "https://yemek.com/tarif/domates-corbasi/"
+    },
+    {
+      "names": ["Ekşili köfte"],
+      "enName": "Tangy köfte stew",
+      "tr": "Küçük köftelerin sulu bir yemekte pişirildiği, limonla ekşilik kazanan bir tariftir.",
+      "en": "Small meatballs simmered in a broth with a lemony finish.",
+      "source": "https://yemek.com/tarif/eksili-kofte/"
+    },
+    {
+      "names": ["Elbasan tava"],
+      "enName": "Elbasan tava",
+      "tr": "Pişmiş et, yoğurtlu ve yumurtalı bir sosla örtülüp fırında kızartılır.",
+      "en": "Cooked meat baked under a yogurt-and-egg topping.",
+      "source": "https://yemek.com/tarif/elbasan-tava/"
+    },
+    {
+      "names": ["Erenler çorbası"],
+      "enName": "Erenler soup",
+      "tr": "Nohut, didiklenmiş tavuk ve erişteyi bir araya getiren sıcak çorbadır.",
+      "en": "A hot soup combining chickpeas, shredded chicken and noodles.",
+      "source": "https://yemek.com/tarif/erenler-corbasi/"
+    },
+    {
+      "names": ["Et döner"],
+      "enName": "Beef or lamb döner",
+      "tr": "İnce et katları dikey şişte kızartılır ve servis için yüzeyinden ince dilimler kesilir.",
+      "en": "Layers of beef or lamb roasted on a vertical spit and shaved into thin slices.",
+      "source": "https://yemek.com/tarif/et-doner/"
+    },
+    {
+      "names": ["Et haşlama"],
+      "enName": "Simmered meat",
+      "tr": "İri et parçaları yumuşayana kadar suda pişirilir. Sebzeli örnekleri de vardır.",
+      "en": "Chunks of meat simmered until tender. Some versions add vegetables.",
+      "source": "https://yemek.com/tarif/sebzeli-et-haslama/"
+    },
+    {
+      "names": ["Et sote"],
+      "enName": "Sautéed meat",
+      "tr": "Küçük doğranmış etin, çoğunlukla biber ve domatesle tavada pişirildiği yemektir.",
+      "en": "Small pieces of meat sautéed in a pan, often with peppers and tomatoes.",
+      "source": "https://yemek.com/tarif/et-sote/"
+    },
+    {
+      "names": ["Etli nohut"],
+      "enName": "Chickpea and meat stew",
+      "tr": "Haşlanmış nohut ve kuşbaşı et, salçalı bir sosta birlikte pişirilir.",
+      "en": "Cooked chickpeas and diced meat simmered together in a tomato-based sauce.",
+      "source": "https://yemek.com/tarif/etli-nohut/"
+    },
+    {
+      "names": ["Etli taze fasulye"],
+      "enName": "Green beans with meat",
+      "tr": "Taze fasulyenin et ve soğanla tencerede pişirildiği sulu yemektir.",
+      "en": "A stew of fresh green beans simmered with meat and onions.",
+      "source": "https://yemek.com/tarif/etli-taze-fasulye/"
+    },
+    {
+      "names": ["Fasulye piyaz", "Fasulye piyazı"],
+      "enName": "White bean piyaz",
+      "tr": "Haşlanmış kuru fasulye, soğan ve yeşilliklerle karıştırılan, ekşili soslu salatadır.",
+      "en": "A white bean salad with onions, herbs and a tangy dressing.",
+      "source": "https://yemek.com/tarif/fasulye-piyaz/"
+    },
+    {
+      "names": ["Fındıklı irmik helva"],
+      "enName": "Hazelnut semolina helva",
+      "tr": "Kavrulmuş irmiğin sütlü şerbet ve fındıkla buluştuğu tatlıdır.",
+      "en": "Toasted semolina sweetened with a milk syrup and finished with hazelnuts.",
+      "source": "https://yemek.com/tarif/sutlu-findikli-irmik-helvasi/"
+    },
+    {
+      "names": ["Fırın tavuk"],
+      "enName": "Oven-roasted chicken",
+      "tr": "Tavuğun baharatlanıp fırında pişirildiği ana yemektir.",
+      "en": "Chicken seasoned and roasted in the oven.",
+      "source": "https://yemek.com/tarif/firinda-tavuk/"
+    },
+    {
+      "names": ["Fırında patatesli soslu but"],
+      "enName": "Roasted chicken thighs with potatoes",
+      "tr": "Soslanan tavuk butları patatesle aynı tepside fırınlanır.",
+      "en": "Seasoned chicken thighs baked in the same tray as potatoes.",
+      "source": "https://yemek.com/tarif/firinda-patatesli-tavuk-but/"
+    },
+    {
+      "names": ["Garnitürlü köfte"],
+      "enName": "Köfte with mixed vegetables",
+      "tr": "Köfte ve sebze garnitürünün aynı yemekte buluştuğu, çoğunlukla fırında yapılan tariftir.",
+      "en": "Meatballs paired with mixed vegetables, often baked together.",
+      "source": "https://yemek.com/tarif/garniturlu-kofte/"
+    },
+    {
+      "names": ["Garnitürlü pirinç pilavı"],
+      "enName": "Rice with mixed vegetables",
+      "tr": "Bezelye ve havuç gibi sebzelerle renklenen pirinç pilavıdır.",
+      "en": "Rice pilaf mixed with vegetables such as peas and carrots.",
+      "source": "https://yemek.com/tarif/garniturlu-pirinc-pilavi/"
+    },
+    {
+      "names": ["Gül böreği"],
+      "enName": "Rose-shaped börek",
+      "tr": "İç harç konan yufka şeritleri sarılıp gül biçimi verildikten sonra fırınlanır.",
+      "en": "Filled yufka pastry rolled into a rose shape and baked.",
+      "source": "https://yemek.com/tarif/gul-boregi/"
+    },
+    {
+      "names": ["Havuç tarator"],
+      "enName": "Carrot tarator",
+      "tr": "Yumuşayana kadar sotelenen havuç, sarımsaklı yoğurtla karıştırılarak soğuk sunulur.",
+      "en": "Sautéed carrots mixed with garlicky yogurt and served chilled.",
+      "source": "https://yemek.com/tarif/havuc-tarator/"
+    },
+    {
+      "names": ["Haydari"],
+      "enName": "Haydari",
+      "tr": "Süzme yoğurtla hazırlanan koyu kıvamlı, sarımsaklı ve otlu bir mezedir.",
+      "en": "A thick strained-yogurt dip seasoned with garlic and herbs.",
+      "source": "https://yemek.com/tarif/haydari/"
+    },
+    {
+      "names": ["İmam bayıldı"],
+      "enName": "İmam bayıldı",
+      "tr": "Patlıcanın soğanlı, domatesli harçla doldurulup zeytinyağıyla pişirildiği yemektir.",
+      "en": "Eggplant stuffed with onions and tomatoes and cooked in olive oil.",
+      "source": "https://yemek.com/tarif/imam-bayildi/"
+    },
+    {
+      "names": ["İrmik helvası"],
+      "enName": "Semolina helva",
+      "tr": "İrmik yağda kavrulduktan sonra şekerli sıvıyla demlendirilerek tatlı hazırlanır.",
+      "en": "Semolina toasted in fat, then steeped in sweetened liquid to make dessert.",
+      "source": "https://tr.wikipedia.org/wiki/%C4%B0rmik_helvas%C4%B1"
+    },
+    {
+      "names": ["İslim köfte"],
+      "enName": "Eggplant-wrapped köfte",
+      "tr": "Uzun patlıcan dilimlerinin köfteyi sardığı, domatesli sosla pişirilen yemektir.",
+      "en": "Meatballs wrapped in long eggplant slices and baked in tomato sauce.",
+      "source": "https://yemek.com/tarif/domatesli-islim-kofte/"
+    },
+    {
+      "names": ["Ispanak çorba"],
+      "enName": "Spinach soup",
+      "tr": "Pişmiş ıspanaktan hazırlanan sıcak bir çorbadır. Örnek tarifte krema kullanılır.",
+      "en": "A hot soup made with cooked spinach. The linked version adds cream.",
+      "source": "https://yemek.com/tarif/ispanak-corbasi/"
+    },
+    {
+      "names": ["Ispanak yemeği"],
+      "enName": "Spinach stew",
+      "tr": "Ispanak, soğanla tencerede yumuşatılır. Bazı tariflerde pirinç eklenir.",
+      "en": "Spinach gently cooked in a pot with onions. Some versions add rice.",
+      "source": "https://yemek.com/tarif/ispanak-yemegi/"
+    },
+    {
+      "names": ["İzmir köfte"],
+      "enName": "İzmir köfte",
+      "tr": "Köfte ve patates dilimleri domatesli sosla birlikte pişirilir.",
+      "en": "Meat patties and potato wedges cooked together in tomato sauce.",
+      "source": "https://tr.wikipedia.org/wiki/%C4%B0zmir_k%C3%B6fte"
+    },
+    {
+      "names": ["Kabak kızartma"],
+      "enName": "Fried zucchini",
+      "tr": "Dilimlenen kabak yağda kızartılır. Yoğurtla servis edilebilir.",
+      "en": "Sliced zucchini fried until golden, sometimes served with yogurt.",
+      "source": "https://yemek.com/tarif/kabak-kizartmasi/"
+    },
+    {
+      "names": ["Kabak mücver"],
+      "enName": "Zucchini fritters",
+      "tr": "Rendelenmiş kabak, yumurta, un ve otlarla harç yapılıp küçük parçalar halinde kızartılır.",
+      "en": "Grated zucchini mixed with egg, flour and herbs, then fried in small fritters.",
+      "source": "https://yemek.com/tarif/kabak-mucver-5/"
+    },
+    {
+      "names": ["Kadayıf", "Kadayıf tatlısı"],
+      "enName": "Syrup-soaked kadayıf",
+      "tr": "Tel tel ayrılan ince hamur tereyağıyla fırınlanır, ardından şerbetle tatlandırılır.",
+      "en": "Fine shredded pastry baked with butter and soaked in syrup.",
+      "source": "https://yemek.com/tarif/kadayif/"
+    },
+    {
+      "names": ["Kadınbudu köfte"],
+      "enName": "Kadınbudu köfte",
+      "tr": "Pirinç ve kıymadan hazırlanan iri köfteler, yumurtaya bulanıp kızartılır.",
+      "en": "Large rice-and-minced-meat patties dipped in egg and fried.",
+      "source": "https://tr.wikipedia.org/wiki/Kad%C4%B1nbudu_k%C3%B6fte"
+    },
+    {
+      "names": ["Karışık kızartma"],
+      "enName": "Mixed fried vegetables",
+      "tr": "Patlıcan, patates ve biber gibi sebzeler ayrı ayrı kızartılıp birlikte sunulur.",
+      "en": "An assortment of fried vegetables, commonly eggplant, potatoes and peppers.",
+      "source": "https://yemek.com/tarif/karisik-kizartma/"
+    },
+    {
+      "names": ["Karışık musakka"],
+      "enName": "Mixed musakka",
+      "tr": "Birden fazla sebzenin kıymalı sosla katlanıp pişirildiği musakka çeşididir.",
+      "en": "A musakka of mixed vegetables layered with a minced-meat sauce.",
+      "source": "https://yemek.com/tarif/karisik-musakka/"
+    },
+    {
+      "names": ["Karnabahar graten"],
+      "enName": "Cauliflower gratin",
+      "tr": "Karnabahar, sos ve peynirle fırınlanarak üstü kızartılır.",
+      "en": "Cauliflower baked with sauce and a cheese topping until browned.",
+      "source": "https://yemek.com/tarif/karnabahar-graten-2/"
+    },
+    {
+      "names": ["Karnabahar kızartrma"],
+      "enName": "Fried cauliflower",
+      "tr": "Parçalara ayrılan karnabahar, ince bir kaplamayla yağda kızartılır.",
+      "en": "Cauliflower florets coated and fried until golden.",
+      "source": "https://yemek.com/tarif/karnabahar-kizartmasi/"
+    },
+    {
+      "names": ["Karnıyarık"],
+      "enName": "Karnıyarık",
+      "tr": "Patlıcanın ortası açılır, soğanlı kıymayla doldurulup fırında pişirilir.",
+      "en": "Split eggplant stuffed with minced meat and onions, then baked.",
+      "source": "https://tr.wikipedia.org/wiki/Karn%C4%B1yar%C4%B1k"
+    },
+    {
+      "names": ["Kaşarlı domates çorba"],
+      "enName": "Tomato soup with kaşar",
+      "tr": "Sıcak domates çorbası, üzerine rendelenmiş kaşar peyniri eklenerek sunulur.",
+      "en": "Hot tomato soup served with grated kaşar cheese.",
+      "source": "https://yemek.com/tarif/kasarli-domates-corbasi/"
+    },
+    {
+      "names": ["Kaşarlı tas kebabı"],
+      "enName": "Tas kebabı with kaşar",
+      "tr": "Sulu et yemeği küçük güveçlere paylaştırılıp kaşar peyniriyle fırınlanır.",
+      "en": "A meat stew portioned into earthenware dishes and baked with kaşar cheese.",
+      "source": "https://www.nefissunumlar.com/kasarli-tas-kebabi/"
+    },
+    {
+      "names": ["Kavurma"],
+      "enName": "Kavurma",
+      "tr": "Etin kendi yağıyla yavaşça pişirildiği, küçük parçalar halinde sunulan yemektir.",
+      "en": "Small pieces of meat slowly cooked in their own fat.",
+      "source": "https://tr.wikipedia.org/wiki/Kavurma"
+    },
+    {
+      "names": ["Keşgül", "Keşkül"],
+      "enName": "Keşkül",
+      "tr": "Süt ve öğütülmüş bademle hazırlanan, soğuk servis edilen koyu kıvamlı tatlıdır.",
+      "en": "A chilled milk pudding traditionally flavoured with ground almonds.",
+      "source": "https://yemek.com/tarif/keskul/"
+    },
+    {
+      "names": ["Kıymalı bezelye"],
+      "enName": "Peas with minced meat",
+      "tr": "Bezelyenin kıymalı, salçalı bir sosta sebzelerle birlikte pişirildiği tencere yemeğidir.",
+      "en": "Peas and vegetables simmered with minced meat in a tomato-based sauce.",
+      "source": "https://yemek.com/tarif/kiymali-bezelye/"
+    },
+    {
+      "names": ["Kıymalı ıspanak"],
+      "enName": "Spinach with minced meat",
+      "tr": "Ispanak, kavrulmuş kıyma ve soğanla birlikte tencerede pişirilir.",
+      "en": "Spinach cooked in a pot with browned minced meat and onions.",
+      "source": "https://yemek.com/tarif/kiymali-ispanak-yemegi/"
+    },
+    {
+      "names": ["Kıymalı makarna"],
+      "enName": "Pasta with minced meat",
+      "tr": "Haşlanmış makarna, kavrulmuş kıymalı sosla karıştırılır.",
+      "en": "Pasta tossed in a sauce made with browned minced meat.",
+      "source": "https://yemek.com/tarif/kiymali-makarna/"
+    },
+    {
+      "names": ["Kıymalı nohut"],
+      "enName": "Chickpeas with minced meat",
+      "tr": "Nohut, kıyma ve salçayla tencerede pişirilerek sulu bir ana yemek hazırlanır.",
+      "en": "Chickpeas simmered with minced meat and tomato paste.",
+      "source": "https://yemek.com/tarif/kiymali-nohut-yemegi/"
+    },
+    {
+      "names": ["Kıymalı yumurtalı ıspanak"],
+      "enName": "Spinach with minced meat and eggs",
+      "tr": "Kıymayla pişen ıspanağın üzerine yumurta kırılıp birlikte pişirilir.",
+      "en": "Eggs are cracked over spinach cooked with minced meat and left to set.",
+      "source": "https://yemek.com/tarif/kiymali-yumurtali-ispanak/"
+    },
+    {
+      "names": ["Komposto"],
+      "enName": "Fruit compote",
+      "tr": "Meyvelerin şekerli suda pişirildiği, meyvesiyle birlikte servis edilen bir içecektir.",
+      "en": "Fruit cooked in sweetened water and served with both the fruit and its liquid.",
+      "source": "https://yemek.com/tarif/meyveli-komposto/"
+    },
+    {
+      "names": ["Körili tavuk"],
+      "enName": "Curried chicken",
+      "tr": "Küçük tavuk parçaları köriyle tatlandırılmış sosta pişirilir.",
+      "en": "Bite-sized chicken pieces cooked in a curry-seasoned sauce.",
+      "source": "https://yemek.com/tarif/korili-tavuk/"
+    },
+    {
+      "names": ["Kremalı mantar makarna"],
+      "enName": "Pasta with creamy mushroom sauce",
+      "tr": "Mantarlar sotelenir, kremalı sosla birleştirilip makarnaya eklenir.",
+      "en": "Sautéed mushrooms are folded into a cream sauce and tossed with pasta.",
+      "source": "https://yemek.com/tarif/kremali-mantar-soslu-makarna/"
+    },
+    {
+      "names": ["Kremalı sebze çorba"],
+      "enName": "Creamy vegetable soup",
+      "tr": "Çeşitli sebzelerle hazırlanan çorbaya krema eklenerek daha yumuşak bir kıvam verilir.",
+      "en": "A mixed vegetable soup rounded out with cream.",
+      "source": "https://yemek.com/tarif/kremali-sebze-corbasi/"
+    },
+    {
+      "names": ["Kuru köfte"],
+      "enName": "Kuru köfte",
+      "tr": "Kıymalı harçtan hazırlanan köfteler, sulu bir sos eklenmeden kızartılır.",
+      "en": "Seasoned minced-meat patties fried and served without a stew sauce.",
+      "source": "https://yemek.com/tarif/kuru-kofte/"
+    },
+    {
+      "names": ["Macar gulaş"],
+      "enName": "Hungarian goulash",
+      "tr": "Kuşbaşı et, soğan ve kırmızı biberle yavaş pişirilen Macar yemeğidir.",
+      "en": "A Hungarian stew of diced meat slow-cooked with onions and paprika.",
+      "source": "https://yemek.com/tarif/macar-gulas/"
+    },
+    {
+      "names": ["Mahluta çorba"],
+      "enName": "Mahluta soup",
+      "tr": "Kırmızı mercimek ve pirinçle hazırlanan, baharatlı bir çorbadır.",
+      "en": "A spiced soup made with red lentils and rice.",
+      "source": "https://yemek.com/tarif/mahluta-corbasi/"
+    },
+    {
+      "names": ["Mantar soslu makarna"],
+      "enName": "Pasta with mushroom sauce",
+      "tr": "Haşlanmış makarna mantar bazlı sosla karıştırılır. Kaynaktaki örnekte sos kremalıdır.",
+      "en": "Pasta tossed with a mushroom sauce. The linked version uses cream.",
+      "source": "https://yemek.com/tarif/kremali-mantar-soslu-makarna/"
+    },
+    {
+      "names": ["Mantar sote"],
+      "enName": "Sautéed mushrooms",
+      "tr": "Mantar dilimleri tavada sotelenir. Örnek tarifte soğan, biber ve domates de kullanılır.",
+      "en": "Sliced mushrooms cooked in a pan. The linked version adds onion, peppers and tomatoes.",
+      "source": "https://yemek.com/tarif/mantar-sote/"
+    },
+    {
+      "names": ["Mantarlı et sote"],
+      "enName": "Beef and mushroom sauté",
+      "tr": "Küçük et parçaları, mantarlarla birlikte tavada pişirilir.",
+      "en": "Small pieces of beef sautéed with mushrooms.",
+      "source": "https://yemek.com/tarif/mantarli-et-sote/"
+    },
+    {
+      "names": ["Mantarlı tavuk sote"],
+      "enName": "Chicken and mushroom sauté",
+      "tr": "Tavuk parçaları ve mantar, sebzelerle birlikte tavada sotelenir.",
+      "en": "Chicken pieces and mushrooms sautéed in a pan with vegetables.",
+      "source": "https://yemek.com/tarif/mantarli-tavuk-sote/"
+    },
+    {
+      "names": ["Mercimekli bulgur pilavı"],
+      "enName": "Bulgur pilaf with lentils",
+      "tr": "Bulgurun haşlanmış mercimekle birlikte pişirildiği pilavdır.",
+      "en": "Bulgur wheat pilaf cooked with lentils.",
+      "source": "https://yemek.com/tarif/mercimekli-bulgur-pilavi/"
+    },
+    {
+      "names": ["Mevsim salata"],
+      "enName": "Seasonal salad",
+      "tr": "Mevsimde bulunan çiğ sebzeler doğranıp ekşili bir sosla karıştırılır.",
+      "en": "Chopped seasonal raw vegetables tossed with a tangy dressing.",
+      "source": "https://yemek.com/tarif/mevsim-salatasi/"
+    },
+    {
+      "names": ["Meyve suyu"],
+      "enName": "Fruit juice",
+      "tr": "Bir veya birden çok meyvenin suyundan elde edilen içecektir.",
+      "en": "A drink made from the juice of one or more fruits.",
+      "source": "https://guvenilirgida.tarimorman.gov.tr/Haber/Detay/15201"
+    },
+    {
+      "names": ["Mısır çorbası"],
+      "enName": "Corn soup",
+      "tr": "Mısır taneleriyle hazırlanan sıcak çorbadır. Süt eklenen tarifleri de vardır.",
+      "en": "A hot soup made with corn kernels. Some versions add milk.",
+      "source": "https://yemek.com/tarif/misir-corbasi-2/"
+    },
+    {
+      "names": ["Mısırlı pirinç pilavı"],
+      "enName": "Rice pilaf with corn",
+      "tr": "Pirinç pilavının mısır taneleriyle birlikte pişirilen çeşididir.",
+      "en": "Rice pilaf prepared with sweetcorn kernels.",
+      "source": "https://yemek.com/tarif/misirli-pilav/"
+    },
+    {
+      "names": ["Misket köfte"],
+      "enName": "Misket köfte",
+      "tr": "Kıymadan hazırlanan, iri misket büyüklüğünde yuvarlak köftelerdir.",
+      "en": "Small round meatballs shaped roughly like large marbles.",
+      "source": "https://yemek.com/tarif/misket-kofte/"
+    },
+    {
+      "names": ["Müceddere pilavı"],
+      "enName": "Müceddere pilaf",
+      "tr": "Bulgur ve yeşil mercimek kullanılarak hazırlanan, soğanla lezzetlendirilen pilavdır.",
+      "en": "Bulgur and green lentil pilaf flavoured with onions.",
+      "source": "https://yemek.com/tarif/muceddere-pilavi/"
+    },
+    {
+      "names": ["Nohut pirinç pilav", "Nohutlu pirinç pilavı"],
+      "enName": "Chickpea rice pilaf",
+      "tr": "Haşlanmış nohutla karıştırılan tane tane pirinç pilavıdır.",
+      "en": "Fluffy rice pilaf combined with cooked chickpeas.",
+      "source": "https://yemek.com/tarif/nohutlu-pirinc-pilavi/"
+    },
+    {
+      "names": ["Nohut salatası"],
+      "enName": "Chickpea salad",
+      "tr": "Haşlanmış nohut, taze sebzeler ve sosla karıştırılarak soğuk sunulur.",
+      "en": "A chilled salad of cooked chickpeas dressed with fresh vegetables.",
+      "source": "https://yemek.com/tarif/nohut-salatasi/"
+    },
+    {
+      "names": ["Nohutlu bulgur pilavı"],
+      "enName": "Bulgur pilaf with chickpeas",
+      "tr": "Bulgur, önceden haşlanmış nohutla pişirilerek pilav yapılır.",
+      "en": "Bulgur wheat cooked with chickpeas as a pilaf.",
+      "source": "https://yemek.com/tarif/nohutlu-bulgur-pilavi/"
+    },
+    {
+      "names": ["Orman kebabı"],
+      "enName": "Orman kebab",
+      "tr": "Kuşbaşı et, bezelye, havuç ve patates gibi sebzelerle tencerede pişirilir.",
+      "en": "A Turkish stew of diced meat with vegetables such as peas, carrots and potatoes.",
+      "source": "https://yemek.com/tarif/orman-kebabi/"
+    },
+    {
+      "names": ["Patates musakka"],
+      "enName": "Potato musakka",
+      "tr": "Patates dilimlerinin kıymalı bir sosla birlikte pişirildiği musakka çeşididir.",
+      "en": "A musakka made by cooking sliced potatoes with a minced-meat sauce.",
+      "source": "https://yemek.com/tarif/patates-musakka/"
+    },
+    {
+      "names": ["Patatesli et sote"],
+      "enName": "Meat and potato sauté",
+      "tr": "Küçük et parçaları patatesle buluşturulup sıcak ana yemek olarak sunulur.",
+      "en": "A hot main dish combining sautéed pieces of meat with potatoes.",
+      "source": "https://yemek.com/tarif/patatesli-et-sote/"
+    },
+    {
+      "names": ["Patatesli tas kebabı"],
+      "enName": "Tas kebabı with potatoes",
+      "tr": "Kuşbaşı et ve patates, salçalı sosta birlikte pişirilen sulu bir yemektir.",
+      "en": "A tomato-based stew of diced meat and potatoes.",
+      "source": "https://yemek.com/tarif/patatesli-tas-kebabi/"
+    },
+    {
+      "names": ["Patlıcan musakka"],
+      "enName": "Eggplant musakka",
+      "tr": "Patlıcan dilimleri, kıymalı domatesli sosla katlanıp pişirilir.",
+      "en": "Sliced eggplant cooked in layers with a tomato and minced-meat sauce.",
+      "source": "https://yemek.com/tarif/patlican-musakka/"
+    },
+    {
+      "names": ["Patlıcan parmak kebap"],
+      "enName": "Eggplant finger kebab",
+      "tr": "Parmak biçiminde doğranan patlıcan ve kuşbaşı et aynı yemekte birlikte pişirilir.",
+      "en": "Finger-cut eggplant cooked with pieces of meat.",
+      "source": "https://yemek.com/tarif/patlicanli-parmak-kebabi/"
+    },
+    {
+      "names": ["Peynirli erişte"],
+      "enName": "Erişte with cheese",
+      "tr": "Şerit biçimli erişte, peynirle karıştırılarak sıcak sunulur. Örnek tarifte sürk peyniri kullanılır.",
+      "en": "Turkish egg noodles served warm with cheese. The linked version uses sürk cheese.",
+      "source": "https://yemek.com/tarif/surk-peynirli-eriste/"
+    },
+    {
+      "names": ["Peynirli makarna"],
+      "enName": "Pasta with cheese",
+      "tr": "Haşlanmış makarnaya, örneğin ufalanmış beyaz peynir ve tereyağı eklenir.",
+      "en": "Cooked pasta served with cheese, often crumbled white cheese and butter.",
+      "source": "https://yemek.com/tarif/peynirli-makarna/"
+    },
+    {
+      "names": ["Peynirli sandal sefası"],
+      "enName": "Cheese-stuffed zucchini boats",
+      "tr": "Boyuna kesilen kabakların içi oyulur, peynirle doldurulup fırınlanır.",
+      "en": "Zucchini halves hollowed into boats, filled with cheese and baked.",
+      "source": "https://yemek.com/tarif/peynirli-sandal-kabak/"
+    },
+    {
+      "names": ["Pırasa yemeği"],
+      "enName": "Leek stew",
+      "tr": "Pırasa, havuç ve çoğu tarifte biraz pirinçle tencerede pişirilir.",
+      "en": "Leeks gently cooked with carrots and, in many versions, a little rice.",
+      "source": "https://yemek.com/tarif/pirasa-yemegi/"
+    },
+    {
+      "names": ["Profiterol"],
+      "enName": "Profiteroles",
+      "tr": "İçi kremayla doldurulan küçük şu hamuru topları, çikolata sosuyla servis edilir.",
+      "en": "Small choux pastry balls filled with cream and served with chocolate sauce.",
+      "source": "https://tr.wikipedia.org/wiki/Profiterol"
+    },
+    {
+      "names": ["Puding"],
+      "enName": "Milk pudding",
+      "tr": "Koyulaştırılan sütlü ve şekerli karışım, soğutularak kaşık tatlısı olarak servis edilir.",
+      "en": "A sweet milk mixture thickened and chilled into a spoonable dessert.",
+      "source": "https://yemek.com/tarif/puding/"
+    },
+    {
+      "names": ["Püreli dalyan köfte"],
+      "enName": "Dalyan meatloaf with mashed potatoes",
+      "tr": "Rulo biçimindeki köfte, patates püresiyle servis edilir veya örnek tarifteki gibi püreyle doldurulur.",
+      "en": "A rolled Turkish meatloaf served with mashed potatoes or filled with them, as in the linked recipe.",
+      "source": "https://nepisirsem.com/tarifler/pureli-dalyan-kofte"
+    },
+    {
+      "names": ["Sade bulgur pilavı"],
+      "enName": "Plain bulgur pilaf",
+      "tr": "Bulgur, su ve yağla pişirilip demlendirilerek tane tane bir pilav hazırlanır.",
+      "en": "Bulgur wheat cooked with water and fat, then rested as a fluffy pilaf.",
+      "source": "https://yemek.com/tarif/sade-bulgur-pilavi/"
+    },
+    {
+      "names": ["Sakızlı muhallebi"],
+      "enName": "Mastic milk pudding",
+      "tr": "Sütlü muhallebiye damla sakızı eklenerek kokulu, koyu kıvamlı bir tatlı yapılır.",
+      "en": "A creamy milk pudding scented with mastic resin.",
+      "source": "https://yemek.com/tarif/sakizli-muhallebi/"
+    },
+    {
+      "names": ["Şakşuka"],
+      "enName": "Şakşuka",
+      "tr": "Kızartılmış patlıcan ve başka sebzeler, sarımsaklı domates sosuyla buluşturulur.",
+      "en": "Fried eggplant and other vegetables combined with a garlicky tomato sauce.",
+      "source": "https://yemek.com/tarif/saksuka/"
+    },
+    {
+      "names": ["Sandal sefası"],
+      "enName": "Stuffed zucchini boats",
+      "tr": "Kabak ikiye ayrılır, içi oyulup doldurulur ve fırına verilir. Örnek tarifin harcı kıymalıdır.",
+      "en": "Zucchini halves are hollowed, stuffed and baked. The linked version uses minced meat.",
+      "source": "https://yemek.com/tarif/sandal-sefasi/"
+    },
+    {
+      "names": ["Saray sarma"],
+      "enName": "Saray sarması",
+      "tr": "İnce bir kat halinde soğutulan muhallebi, kremayla birlikte sarılıp dilimlenir.",
+      "en": "A thin sheet of chilled milk pudding rolled with cream and cut into portions.",
+      "source": "https://yemek.com/tarif/saray-sarmasi/"
+    },
+    {
+      "names": ["Sebzeli bulgur pilavı"],
+      "enName": "Bulgur pilaf with vegetables",
+      "tr": "Bulgur pilavı, doğranmış sebzeler ve çoğu tarifte salçayla birlikte pişirilir.",
+      "en": "Bulgur pilaf cooked with chopped vegetables, often with a little tomato paste.",
+      "source": "https://yemek.com/tarif/sebzeli-bulgur-pilavi/"
+    },
+    {
+      "names": ["Sebzeli çorba"],
+      "enName": "Vegetable soup",
+      "tr": "Çeşitli sebzelerin bir arada pişirildiği çorbadır. Bağlantıdaki örnek kış sebzeleri kullanır.",
+      "en": "A soup of mixed vegetables. The linked example uses winter vegetables.",
+      "source": "https://yemek.com/tarif/kis-sebzeli-corba/"
+    },
+    {
+      "names": ["Sebzeli et sote"],
+      "enName": "Sautéed meat with vegetables",
+      "tr": "Kuşbaşı etin biber, soğan ve başka sebzelerle tavada pişirildiği yemektir.",
+      "en": "Diced meat sautéed with peppers, onions and other vegetables.",
+      "source": "https://yemek.com/tarif/sebzeli-et-sote/"
+    },
+    {
+      "names": ["Sebzeli kavurma"],
+      "enName": "Kavurma with vegetables",
+      "tr": "Kavrulan et parçalarına biber, soğan ya da domates gibi sebzeler eklenir.",
+      "en": "Pieces of meat cooked with vegetables such as peppers, onions or tomatoes.",
+      "source": "https://yemek.com/tarif/sebzeli-et-kavurma/"
+    },
+    {
+      "names": ["Sebzeli köfte"],
+      "enName": "Köfte with vegetables",
+      "tr": "Sebzelerle birlikte pişirilen köfte çeşididir. Örnek tarif kıymalı köfte kullanır.",
+      "en": "Köfte prepared with vegetables. The linked version uses minced-meat patties.",
+      "source": "https://yemek.com/tarif/sebzeli-kofte-2/"
+    },
+    {
+      "names": ["Sebzeli misket köfte"],
+      "enName": "Small meatballs with vegetables",
+      "tr": "Misket boyutundaki köfteler, doğranmış sebzelerle birlikte pişirilir.",
+      "en": "Marble-sized meatballs cooked with chopped vegetables.",
+      "source": "https://yemek.com/tarif/sebzeli-misket-kofte/"
+    },
+    {
+      "names": ["Şehriye çorba"],
+      "enName": "Vermicelli soup",
+      "tr": "İnce şehriyenin suda ya da et suyunda pişirildiği çorbadır. Domatesli örnekleri yaygındır.",
+      "en": "A soup with fine vermicelli simmered in stock or water, often with tomato.",
+      "source": "https://yemek.com/tarif/sehriye-corbasi/"
+    },
+    {
+      "names": ["Şehriyeli bulgur pilavı", "Tel şehriyeli bulgur pilavı"],
+      "enName": "Bulgur and vermicelli pilaf",
+      "tr": "Bulgur, kavrulmuş şehriyeyle birlikte pişirilerek pilav yapılır.",
+      "en": "Bulgur wheat cooked with toasted vermicelli as a pilaf.",
+      "source": "https://yemek.com/tarif/sehriyeli-bulgur-pilavi/"
+    },
+    {
+      "names": ["Şehriyeli pirinç pilavı"],
+      "enName": "Rice pilaf with toasted pasta",
+      "tr": "Kavrulmuş şehriye pirinçle birlikte pişirilerek tane tane bir pilav hazırlanır.",
+      "en": "Rice pilaf cooked with small pieces of toasted pasta.",
+      "source": "https://yemek.com/tarif/sehriyeli-pirinc-pilavi/"
+    },
+    {
+      "names": ["Şehriyeli tavuk suyu çorba"],
+      "enName": "Chicken broth with vermicelli",
+      "tr": "Tavuk suyunda şehriye pişirilir. Örnek tarifte tavuk eti de çorbaya eklenir.",
+      "en": "Vermicelli simmered in chicken broth. The linked version also adds chicken meat.",
+      "source": "https://yemek.com/tarif/sehriyeli-tavuk-suyu-corba/"
+    },
+    {
+      "names": ["Şinitzel"],
+      "enName": "Schnitzel",
+      "tr": "İnceltilen et, yumurta ve ekmek kırıntısıyla kaplanıp kızartılır. Örnek tarifte tavuk kullanılır.",
+      "en": "Thin meat coated in egg and breadcrumbs and fried. The linked version uses chicken.",
+      "source": "https://yemek.com/tarif/sinitzel-3/"
+    },
+    {
+      "names": ["Soğanlı yahni"],
+      "enName": "Onion and meat stew",
+      "tr": "Kuşbaşı et, soğanla birlikte ağır ağır pişirilir. Küçük arpacık soğanlı hali yaygındır.",
+      "en": "Diced meat slowly simmered with onions, often small pearl onions.",
+      "source": "https://yemek.com/tarif/arpacik-soganli-yahni/"
+    },
+    {
+      "names": ["Soğuk çorba"],
+      "enName": "Chilled soup",
+      "tr": "Soğuk servis edilen çorba çeşididir. Kaynaktaki örnek yoğurt, salatalık ve nohutla hazırlanır.",
+      "en": "A soup served chilled. The linked example uses yogurt, cucumber and chickpeas.",
+      "source": "https://yemek.com/tarif/soguk-corba/"
+    },
+    {
+      "names": ["Soslu makarna"],
+      "enName": "Pasta with sauce",
+      "tr": "Haşlanan makarna bir sosla birlikte sunulur. Kaynaktaki örnek domates sosludur.",
+      "en": "Cooked pasta served with a sauce. The linked version uses tomato sauce.",
+      "source": "https://yemek.com/tarif/soslu-makarna/"
+    },
+    {
+      "names": ["Soslu patlıcan"],
+      "enName": "Eggplant in sauce",
+      "tr": "Pişirilmiş patlıcanın sosla birlikte servis edildiği yemektir. Domatesli sosla hazırlanabilir.",
+      "en": "Cooked eggplant served with a sauce, which may be tomato-based.",
+      "source": "https://yemek.com/tarif/soslu-patlican/"
+    },
+    {
+      "names": ["Sultan (yufka) kebabı"],
+      "enName": "Sultan kebab in yufka",
+      "tr": "Etli ya da tavuklu iç yufkaya sarılıp fırınlanır. Beşamel soslu örneği yaygındır.",
+      "en": "Meat or chicken filling wrapped in yufka pastry and baked, often with béchamel.",
+      "source": "https://yemek.com/tarif/sultan-kebabi/"
+    },
+    {
+      "names": ["Supangle"],
+      "enName": "Supangle",
+      "tr": "Kakaolu ya da çikolatalı sütlü tatlıdır. Bazen kasenin dibine bir parça kek konur.",
+      "en": "A Turkish chocolate milk pudding, sometimes served over a piece of cake.",
+      "source": "https://tr.wikipedia.org/wiki/Supangle"
+    },
+    {
+      "names": ["Sütlaç"],
+      "enName": "Sütlaç",
+      "tr": "Pirinç ve süt pişirilerek hazırlanan tatlıdır. Fırında üzeri kızartılan bir çeşidi de vardır.",
+      "en": "A Turkish rice pudding made with milk. Some versions are browned in the oven.",
+      "source": "https://tr.wikipedia.org/wiki/S%C3%BCtla%C3%A7"
+    },
+    {
+      "names": ["Tahin helva", "Tahin helvası"],
+      "enName": "Tahini halva",
+      "tr": "Susam ezmesinin şekerle buluştuğu, dilimlenerek sunulan tatlıdır.",
+      "en": "A sliceable sweet made from sesame paste and sugar.",
+      "source": "https://yemek.com/tarif/kolay-tahin-helvasi/"
+    },
+    {
+      "names": ["Tas kebabı"],
+      "enName": "Tas kebabı",
+      "tr": "Kuşbaşı et, soğan ve salçayla yumuşayana kadar pişirilir. Sulu kıvamda servis edilir.",
+      "en": "Diced meat simmered until tender with onions and tomato paste and served as a stew.",
+      "source": "https://tr.wikipedia.org/wiki/Tas_kebab%C4%B1"
+    },
+    {
+      "names": ["Tavuk döner"],
+      "enName": "Chicken döner",
+      "tr": "Baharatlı tavuk katları kızartılıp ince ince dilimlenir.",
+      "en": "Seasoned layers of chicken are roasted and shaved into thin slices.",
+      "source": "https://yemek.com/tarif/tavuk-doner/"
+    },
+    {
+      "names": ["Tavuk fajita"],
+      "enName": "Chicken fajitas",
+      "tr": "Tavuk şeritleri, biber ve soğanla yüksek ateşte sotelenir. Tortillayla servis edilebilir.",
+      "en": "Chicken strips sautéed with peppers and onions, often served with tortillas.",
+      "source": "https://yemek.com/tarif/tavuk-fajita/"
+    },
+    {
+      "names": ["Tavuk graten"],
+      "enName": "Chicken gratin",
+      "tr": "Tavuk, sebze veya sosla fırınlanıp üst katmanı kızartılır.",
+      "en": "Chicken baked with vegetables or sauce until the top browns.",
+      "source": "https://yemek.com/tarif/tavuk-graten/"
+    },
+    {
+      "names": ["Tavuk haşlama"],
+      "enName": "Simmered chicken",
+      "tr": "Tavuk, su içinde patates, havuç ve soğan gibi sebzelerle yumuşayana kadar pişirilir.",
+      "en": "Chicken simmered until tender with vegetables such as potatoes, carrots and onion.",
+      "source": "https://yemek.com/tarif/tavuk-haslama/"
+    },
+    {
+      "names": ["Tavuk kavurma"],
+      "enName": "Tavuk kavurma",
+      "tr": "Küçük tavuk parçaları, yağ ve baharatla tavada kavrularak hazırlanır.",
+      "en": "Small pieces of chicken cooked in a pan with fat and seasonings.",
+      "source": "https://yemek.com/tarif/tavuk-kavurma/"
+    },
+    {
+      "names": ["Tavuk pirzola"],
+      "enName": "Tavuk pirzola",
+      "tr": "Baharatlanmış tavuk but parçaları tava, ızgara ya da fırında pişirilir.",
+      "en": "Seasoned cuts of chicken thigh cooked in a pan, on a grill or in the oven.",
+      "source": "https://yemek.com/tarif/tavuk-pirzola/"
+    },
+    {
+      "names": ["Tavuk şiş"],
+      "enName": "Chicken skewers",
+      "tr": "Kuşbaşı tavuk baharatlanıp şişlere dizilir ve kızarana kadar pişirilir.",
+      "en": "Seasoned pieces of chicken threaded onto skewers and cooked until browned.",
+      "source": "https://yemek.com/tarif/tavuk-sis/"
+    },
+    {
+      "names": ["Tavuk sote"],
+      "enName": "Chicken sauté",
+      "tr": "Küçük tavuk parçaları, soğan ile biber ve domates gibi sebzelerle tavada pişirilir.",
+      "en": "Small chicken pieces sautéed with onions and vegetables such as peppers and tomatoes.",
+      "source": "https://yemek.com/tarif/tavuk-sote/"
+    },
+    {
+      "names": ["Tavuk suyu çorba"],
+      "enName": "Chicken broth soup",
+      "tr": "Tavuğun haşlama suyuyla hazırlanır. Çorbaya tavuk parçaları ya da şehriye katılabilir.",
+      "en": "Soup made from chicken broth, sometimes with chicken pieces or vermicelli added.",
+      "source": "https://yemek.com/tarif/tavuk-suyu-corbasi/"
+    },
+    {
+      "names": ["Taze fasulye"],
+      "enName": "Green bean stew",
+      "tr": "Taze fasulye, domates ve soğanla tencerede yumuşayana kadar pişirilir.",
+      "en": "Fresh green beans simmered with tomatoes and onions until tender.",
+      "source": "https://yemek.com/tarif/taze-fasulye-1/"
+    },
+    {
+      "names": ["Tereyağlı bulgur pilavı"],
+      "enName": "Buttered bulgur pilaf",
+      "tr": "Pilavlık bulgur, tadını tereyağından alan bir pilav olarak pişirilir.",
+      "en": "Bulgur wheat cooked as a pilaf flavoured with butter.",
+      "source": "https://yemek.com/tarif/tereyagli-bulgur-pilavi-2/"
+    },
+    {
+      "names": ["Toyga çorba"],
+      "enName": "Toyga soup",
+      "tr": "Yoğurt ve tahıl kullanılan yöresel çorbadır. Yöreye göre pirinç, yarma veya nohut kullanılabilir.",
+      "en": "A regional yogurt and grain soup. Versions may use rice, cracked wheat or chickpeas.",
+      "source": "https://www.kulturportali.gov.tr/turkiye/afyonkarahisar/neyenir/toyga-togga-corbasi"
+    },
+    {
+      "names": ["Tulumba"],
+      "enName": "Tulumba pastry",
+      "tr": "Tırtıklı biçimde sıkılan hamur kızartılır, ardından şerbete batırılır.",
+      "en": "Ridged pieces of dough deep-fried and soaked in syrup.",
+      "source": "https://yemek.com/tarif/tulumba-tatlisi/"
+    },
+    {
+      "names": ["Un helvası"],
+      "enName": "Flour helva",
+      "tr": "Un yağda kavrulur, şekerli sıvıyla karıştırılıp helva kıvamına getirilir.",
+      "en": "Flour toasted in fat and mixed with sweetened liquid to make helva.",
+      "source": "https://tr.wikipedia.org/wiki/Un_helvas%C4%B1"
+    },
+    {
+      "names": ["Yayla çorba"],
+      "enName": "Yayla soup",
+      "tr": "Yoğurt ve pirinçle hazırlanan çorba, çoğunlukla naneli yağla tatlandırılır.",
+      "en": "A yogurt and rice soup often finished with mint-infused butter.",
+      "source": "https://yemek.com/tarif/yayla-corbasi/"
+    },
+    {
+      "names": ["Yoğurtlu brokoli"],
+      "enName": "Broccoli with yogurt",
+      "tr": "Pişmiş brokoli, çoğu zaman sarımsaklı yoğurtla karıştırılır veya üzerine yoğurt dökülür.",
+      "en": "Cooked broccoli mixed with or topped with yogurt, often seasoned with garlic.",
+      "source": "https://yemek.com/tarif/yogurtlu-brokoli-salatasi/"
+    },
+    {
+      "names": ["Yoğurtlu karnabahar"],
+      "enName": "Cauliflower with yogurt",
+      "tr": "Pişirilen karnabahar, sarımsaklı yoğurtla bir araya getirilir.",
+      "en": "Cooked cauliflower topped with garlicky yogurt.",
+      "source": "https://yemek.com/tarif/yogurtlu-karnabahar-2/"
+    },
+    {
+      "names": ["Yoğurtlu makarna"],
+      "enName": "Pasta with yogurt",
+      "tr": "Haşlanan makarna yoğurtla servis edilir. Üstüne baharatlı yağ veya salçalı sos gezdirilebilir.",
+      "en": "Pasta served with yogurt, sometimes finished with spiced oil or tomato sauce.",
+      "source": "https://yemek.com/tarif/yogurtlu-makarna/"
+    },
+    {
+      "names": ["Yoğurtlu makarna salata", "Yoğurtlu makarna salatası"],
+      "enName": "Yogurt pasta salad",
+      "tr": "Soğutulan küçük makarnalar, yoğurtlu sos ve sebzelerle karıştırılır.",
+      "en": "Small pasta shapes cooled and mixed with yogurt dressing and vegetables.",
+      "source": "https://yemek.com/tarif/yogurtlu-makarna-salatasi/"
+    },
+    {
+      "names": ["Yoğurtlu patlıcan"],
+      "enName": "Eggplant with yogurt",
+      "tr": "Pişmiş patlıcan ezilip ya da doğranıp yoğurtla karıştırılır. Kaynaktaki örnek közlenmiş patlıcan kullanır.",
+      "en": "Cooked eggplant mixed with yogurt. The linked recipe uses roasted eggplant.",
+      "source": "https://yemek.com/tarif/yogurtlu-koz-patlican/"
+    },
+    {
+      "names": ["Yoğurtlu şaksuka"],
+      "enName": "Şakşuka with yogurt",
+      "tr": "Kızartılmış sebzelere şakşukanın domates sosuyla birlikte yoğurt da eklenir.",
+      "en": "Fried vegetables topped with both the tomato sauce used in şakşuka and yogurt.",
+      "source": "https://yemek.com/tarif/yogurtlu-saksuka/"
+    },
+    {
+      "names": ["Yufka kebabı"],
+      "enName": "Yufka kebab",
+      "tr": "Etli bir harç, ince yufkaya sarılıp fırında pişirilir.",
+      "en": "A meat filling wrapped in thin yufka pastry and baked.",
+      "source": "https://yemek.com/tarif/yufka-kebabi/"
+    },
+    {
+      "names": ["Yumurtalı ıspanak"],
+      "enName": "Spinach with eggs",
+      "tr": "Tavada yumuşatılan ıspanağın üzerine yumurta kırılıp pişirilir.",
+      "en": "Eggs cracked over sautéed spinach and cooked until set.",
+      "source": "https://yemek.com/tarif/yumurtali-ispanak/"
+    },
+    {
+      "names": ["Cevizli peynirli makarna"],
+      "enName": "Pasta with cheese and walnuts",
+      "tr": "Haşlanmış makarna, ufalanmış peynir ve dövülmüş cevizle karıştırılır.",
+      "en": "Cooked pasta tossed with crumbled cheese and crushed walnuts.",
+      "source": "https://www.muratbey.com.tr/tarifler/cevizli-kasarli-leziz-makarna"
+    },
+    {
+      "names": ["Kaşarlı güveç"],
+      "enName": "Earthenware casserole with kaşar",
+      "tr": "Güveç kabında pişirilen yemek kaşar peyniriyle kaplanır. Bağlantıdaki örnek et ve sebzelidir.",
+      "en": "An earthenware casserole finished with melted kaşar cheese. The linked example uses meat and vegetables.",
+      "source": "https://www.gazetegercek.com.tr/firinda-kasarli-guvecte-et-sote-tarifi/214394"
+    },
+    {
+      "names": ["Mantarlı tavuk graten"],
+      "enName": "Chicken and mushroom gratin",
+      "tr": "Sotelenen tavuk ve mantar, fırında üstü kızarana kadar sosla pişirilir.",
+      "en": "Sautéed chicken and mushrooms baked in sauce until the top browns.",
+      "source": "https://www.lezizyemeklerim.com/yemek-tarifi/tavuklu-mantarli-graten/21478"
+    },
+    {
+      "names": ["Mısırlı çorba"],
+      "enName": "Soup with corn",
+      "tr": "Mısır tanelerinin kullanıldığı bir çorbadır. Bağlantıdaki tarif sütlü bir örnektir.",
+      "en": "A soup containing corn kernels. The linked example uses milk.",
+      "source": "https://yemek.com/tarif/misir-corbasi-2/"
+    },
+    {
+      "names": ["Nohutlu yarma çorba"],
+      "enName": "Chickpea and cracked wheat soup",
+      "tr": "Nohut ve iri kırılmış buğday çorbada buluşur. Bağlantıdaki örnekte yoğurtlu terbiye kullanılır.",
+      "en": "A soup of chickpeas and cracked wheat. The linked version adds a yogurt liaison.",
+      "source": "https://www.sofra.com.tr/tarif/corba/nohutlu-yarma-corbasi-tarifi"
+    },
+    {
+      "names": ["Nugget patates kızartması", "Nugget ve patates kızartma", "Nugget ve patates kızartması"],
+      "enName": "Chicken nuggets and fries",
+      "tr": "Pane kaplı küçük tavuk parçaları patates kızartmasıyla aynı tabakta sunulur.",
+      "en": "Small breaded chicken pieces served with fries.",
+      "source": "https://yemek.com/nugget-yanina-ne-gider/"
+    },
+    {
+      "names": ["Sebzeli et türlü"],
+      "enName": "Meat and mixed vegetable stew",
+      "tr": "Kuşbaşı et, patlıcan, kabak veya patates gibi sebzelerle birlikte tencerede yumuşatılır.",
+      "en": "Diced meat simmered with mixed vegetables such as eggplant, zucchini or potatoes.",
+      "source": "https://yemek.com/tarif/etli-turlu/"
+    },
+    {
+      "names": ["Sebzeli şehriye çorba"],
+      "enName": "Vegetable and orzo soup",
+      "tr": "Küçük doğranmış sebzeler şehriyeyle birlikte suda ya da et suyunda pişirilir.",
+      "en": "Chopped vegetables and small pasta simmered together in water or stock.",
+      "source": "https://www.lezzet.com.tr/yemek-tarifleri/corbalar/corba-tarifleri/lokanta-usulu-sebzeli-sehriye-corbasi-tarifi"
+    },
+    {
+      "names": ["Sebzeli tas kebabı"],
+      "enName": "Tas kebabı with vegetables",
+      "tr": "Kuşbaşı et, havuç ve patates gibi sebzelerle birlikte sulu kıvamda pişirilir.",
+      "en": "Diced meat simmered with vegetables such as carrots and potatoes.",
+      "source": "https://beslenmevediyetetik.ege.edu.tr/files/beslenmevediyetetik/icerik/beslenmeilkelerifoyu2021-2022.pdf#page=122"
+    },
+    {
+      "names": ["Vejetaryen mantı"],
+      "enName": "Vegetarian mantı",
+      "tr": "Küçük mantı hamurları etsiz harçla doldurulur. Örnek tarif sebze ve pirinç kullanır.",
+      "en": "Small Turkish dumplings with a meat-free filling. The linked recipe uses vegetables and rice.",
+      "source": "https://www.lezzet.com.tr/yemek-tarifleri/hamurisi-tarifleri/manti-tarifleri/vejetaryen-manti"
+    },
+    {
+      "names": ["Yoğurtlu hamur çorbası"],
+      "enName": "Yogurt soup with dough pieces",
+      "tr": "Küçük kesilmiş hamur parçaları çorbada pişirilir ve yoğurtlu terbiye eklenir.",
+      "en": "Small pieces of dough simmered in soup and thickened with a yogurt liaison.",
+      "source": "https://jotags.net/index.php/jotags/en/article/download/877/1536/1514#page=12"
+    },
+    {
+      "names": ["Zerdeçallı tavuk sote"],
+      "enName": "Turmeric chicken sauté",
+      "tr": "Tavada pişirilen tavuk parçaları zerdeçalla tatlandırılır. Örnek tarif sütlü sos kullanır.",
+      "en": "Pan-cooked chicken flavoured with turmeric. The linked version uses a milk-based sauce.",
+      "source": "https://yemek.com/tarif/zerdecalli-tavuk-2/"
+    },
+    {
+      "names": ["Cordon blue, elma dilim patates"],
+      "enName": "Cordon bleu with potato wedges",
+      "tr": "Peynir dolgulu pane et, iri patates dilimleriyle servis edilir. Bağlantı cordon bleu örneğini gösterir.",
+      "en": "Breaded, cheese-filled meat served with potato wedges. The link shows an example of cordon bleu.",
+      "source": "https://yemek.com/tarif/cordon-bleu/"
+    },
+    {
+      "names": ["Cordon blue, patates kızartması", "Cordon blue ve patates kızartma"],
+      "enName": "Cordon bleu with fries",
+      "tr": "Peynir dolgulu pane etin yanında patates kızartması sunulan tabaktır.",
+      "en": "Breaded, cheese-filled meat served with fries.",
+      "source": "https://bohobandirma.com/dijital-menu/yemek"
+    },
+    {
+      "names": ["Fırın tavuk nohutlu pirinç pilavı"],
+      "enName": "Roast chicken with chickpea rice",
+      "tr": "Fırında pişen tavuk, nohutlu pirinç pilavıyla birlikte sunulur.",
+      "en": "Oven-roasted chicken served with chickpea rice pilaf.",
+      "source": "https://www.nefislezzetim.com/firinda-tavuk-2/"
+    },
+    {
+      "names": ["Salata"],
+      "enName": "Salad",
+      "tr": "Genellikle sebze ya da yeşilliklerin bir sosla karıştırıldığı yemektir. Kullanılan sebzeler değişebilir.",
+      "en": "A dish usually made by tossing vegetables or greens with a dressing. The ingredients can vary.",
+      "source": "https://tr.wiktionary.org/wiki/salata"
+    },
+    {
+      "names": ["Salça soslu tavuk haşlama"],
+      "enName": "Simmered chicken with tomato sauce",
+      "tr": "Haşlanmış tavuk, salçalı sosla servis edilir. Kaynaktaki örnekte sos tavuğun üzerine sürülür.",
+      "en": "Simmered chicken served with a tomato-paste sauce. The linked recipe brushes the sauce onto the chicken.",
+      "source": "https://www.nihaletik.com/yemek/ana-yemekler/tavuk-yemekleri/koy-tavugu-haslama/"
+    },
+    {
+      "names": ["Sebzeli kebap"],
+      "enName": "Vegetable kebab",
+      "tr": "Etin patlıcan, patates ya da biber gibi sebzelerle birlikte pişirildiği kebap çeşididir.",
+      "en": "A kebab dish of meat cooked with vegetables such as eggplant, potatoes or peppers.",
+      "source": "https://www.yudum.net/tarif/sebzeli-kebap"
+    },
+    {
+      "names": ["Sütlü tatlı"],
+      "enName": "Milk-based dessert",
+      "tr": "Sütle hazırlanan bir tatlı grubudur. Muhallebi, sütlaç ve kazandibi bu gruba örnektir.",
+      "en": "A category of milk-based desserts, including milk pudding, rice pudding and kazandibi.",
+      "source": "https://yemek.com/sutlu-tatli-tarifleri/"
+    },
+    {
+      "names": ["Yoğurt ve baklava"],
+      "enName": "Yogurt and baklava",
+      "tr": "Yoğurt ile kat kat hamurdan yapılan şerbetli baklava birlikte sunulur. Bağlantı baklavayı gösterir.",
+      "en": "Yogurt served alongside baklava, a layered pastry soaked in syrup. The link shows the baklava.",
+      "source": "https://tr.wikipedia.org/wiki/Baklava"
     }
   ]
 }
